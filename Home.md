@@ -4,3 +4,4 @@
 
 
 _<p align="center">Wiki is a work in progress</p>_
+<p align="center">Use the sidebar links for detailed information</p>_
