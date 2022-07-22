@@ -73,3 +73,4 @@ The block ID for a crafting table is `minecraft:crafting_table`, so the resultin
 ```yml
       minecraft:crafting_table: '#7B4B2B'
 ```
+Finally just simply add the lines you created to the `advanced.yml file`, your colors will now show up after a new render of the map!
