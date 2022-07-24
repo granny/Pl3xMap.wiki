@@ -46,7 +46,7 @@ Here is that script:
 ```bash
 for file in *.png
 do
-  hex=`magick convert $file -resize 1x1 txt:- | grep -Po "#[[:xdigit:]]{6}"`
+  hex=`convert $file -resize 1x1 txt:- | grep -Po "#[[:xdigit:]]{6}"`
   echo "      minecraft:"${file%.*}": '"$hex"'"
 done >textures_hex.txt
 ```
