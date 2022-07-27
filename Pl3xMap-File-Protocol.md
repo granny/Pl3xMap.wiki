@@ -1,28 +1,28 @@
-Pl3xMap files are specifically designed to hold relevant information about a Minecraft region in order to display data on the map with cannot be obtained from a PNG/Webp image.
+Pl3xMap files are designed to hold relevant information about a Minecraft region in order to display data on the map which cannot be obtained from a PNG/WebP image.
 
 ## Header
 
-The first 8 bytes of these files will always contain the Pl3xMap signature.
+The 8 bytes at the start of this file will always contain the Pl3xMap signature.
 
-The first 7 will always be `70 6C 33 78 6D 61 70` which can be decoded from HEX to DEC then ASCII to read as `pl3xmap`.
+The first 7 bytes, `70 6C 33 78 6D 61 70`, can be decoded from HEX -> DEC -> ASCII to read as `pl3xmap`.
 
-```
+```yaml
 HEX:    70  6C  33  78  6D  61  70
 DEC:    112 108 51  120 109 97  112
 ASCII:  p   l   3   x   m   a   p
 ```
 
-The last is the version of this file, currently `01`.
+The last byte is the version of this file (currently `01`).
 
 ## Body
 
-### Region info
+### Region Info
 
-The next 12 bytes are reserved for 3 integers representing the region x and z coordinates, followed by the region's minimum build height.
+The next 12 bytes are reserved for 3 integers; The x and z coordinates of a region followed by the region's minimum build height.
 
 ```java
 int header  = 20;                        // the number of bytes to skip for the header
-int regionX = getInt(bytes, header);     // get integer starting at end of header
+int regionX = getInt(bytes, header);     // get integer starting at the end of header
 int regionZ = getInt(bytes, header + 4); // get next integer (integers are 32 bits, so 4 bytes)
 int minY    = getInt(bytes, header + 8); // get next integer
 
@@ -35,11 +35,11 @@ public int getInt(byte[] bytes, int position) {
 }
 ```
 
-### Block info
+### Block Info
 
 All remaining bytes represent blocks in the region. Each block is a 32 bit packed integer.
 
-These blocks are arranged in order starting the the northwest corner of the region moving to the east moving south one block and back to the farthest west after reaching the farthest east block (described as `z * 512 + x`).
+This is ordered from left-to-right then top-to-bottom, starting from the northwest corner of a region (described as `z * 512 + x`).
 
 ```java
 int count = 0;
@@ -51,11 +51,12 @@ for (int z = 0; z < 512; z++) {
 }
 ```
 
-You can get a block's packed integer from the file for a specific block with this formula
+You can get a packed integer for a specific block from the file with this formula.
+
 ```java
 int header = 20;                           // the number of bytes to skip for the header
 int index = ((z & 511) * 512 + (x & 511)); // get the index from world coordinates
-int position = header + index * 4;         // get start position of packed integer
+int position = header + index * 4;         // get the start position of a packed integer
                                            // (4 because 32 bit integer is 4 bytes)
 int packed = getInt(position);             // getInt convenience method from above
 System.out.println(packed);                // outputs the packed integer
@@ -63,7 +64,7 @@ System.out.println(packed);                // outputs the packed integer
 
 ### Packed Integer
 
-The packed integer contains the block, biome, and y coordinate. These are all integers after unpacking.
+The packed integer contains the block, biome, and y coordinate. These are all integers after being unpacked.
 
 The first 10 bits are the block.
 The next 10 bits are the biome.
@@ -83,12 +84,12 @@ int yPos = (packed << 20) >> 20;
 
 ### Palette Indexes
 
-Both blocks and biomes are stored as their palette index. Indexes are built when the BlockInfo plugin loads and stored into separate files.
+Both blocks and biomes are stored as their palette index. Indexes are built when the BlockInfo plugin loads and stores the data in separate files.
 
 Block indexes are stored at `web/tiles/blocks.gz` globally.
 Biome indexes are stored at `web/tiles/world/biomes.gz` per world.
 
-The palettes are simply json files with key->value pairs of a unique index and name.
+The palettes are simply JSON files with key->value pairs of a unique index and name.
 
 ### Y Coordinate
 
