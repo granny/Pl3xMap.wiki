@@ -14,8 +14,6 @@ ASCII:  p   l   3   x   m   a   p
 
 The last byte is the version of this file (currently `01`).
 
-## Body
-
 ### Region Info
 
 The next 12 bytes are reserved for 3 integers; The x and z coordinates of a region followed by the region's minimum build height.
@@ -35,6 +33,8 @@ public int getInt(byte[] bytes, int position) {
     return val;
 }
 ```
+
+## Body
 
 ### Block Info
 
