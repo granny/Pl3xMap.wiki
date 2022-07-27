@@ -2,6 +2,8 @@ Pl3xMap files are designed to hold relevant information about a Minecraft region
 
 ## Header
 
+### Signature
+
 The 8 bytes at the start of this file will always contain the Pl3xMap signature.
 
 The first 7 bytes, `70 6C 33 78 6D 61 70`, can be decoded from HEX -> DEC -> ASCII to read as `pl3xmap`.
@@ -12,7 +14,7 @@ DEC:    112 108 51  120 109 97  112
 ASCII:  p   l   3   x   m   a   p
 ```
 
-The last byte is the version of this file (currently `01`).
+The eighth byte is the version of this file (currently `01`).
 
 ### Region Info
 
