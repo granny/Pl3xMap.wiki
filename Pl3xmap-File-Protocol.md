@@ -1,6 +1,6 @@
 Pl3xMap files are specifically designed to hold relevant information about a Minecraft region in order to display data on the map with cannot be obtained from a PNG/Webp image.
 
-### Header
+## Header
 
 The first 8 bytes of these files will always contain the Pl3xMap signature.
 
@@ -14,9 +14,9 @@ ASCII:  p   l   3   x   m   a   p
 
 The last is the version of this file, currently `01`.
 
-### Body
+## Body
 
-#### Region info
+### Region info
 
 The next 12 bytes are reserved for 3 integers representing the region x and z coordinates, followed by the region's minimum build height.
 
@@ -35,7 +35,7 @@ public int getInt(byte[] bytes, int position) {
 }
 ```
 
-#### Block info
+### Block info
 
 All remaining bytes represent blocks in the region. Each block is a 32 bit packed integer.
 
@@ -61,7 +61,7 @@ int packed = getInt(position);             // getInt convenience method from abo
 System.out.println(packed);                // outputs the packed integer
 ```
 
-#### Packed Integer
+### Packed Integer
 
 The packed integer contains the block, biome, and y coordinate. These are all integers after unpacking.
 
@@ -81,7 +81,7 @@ int biome = (packed << 10) >> 22;
 int yPos = (packed << 20) >> 20;
 ```
 
-#### Palette Indexes
+### Palette Indexes
 
 Both blocks and biomes are stored as their palette index. Indexes are built when the BlockInfo plugin loads and stored into separate files.
 
@@ -90,7 +90,7 @@ Biome indexes are stored at `web/tiles/world/biomes.gz` per world.
 
 The palettes are simply json files with key->value pairs of a unique index and name.
 
-#### Y Coordinate
+### Y Coordinate
 
 The y coordinate is offset with the region's minimum build height. You can obtain the minimum build height from the region section of the file (explained above). Once you have both values you can simply add them together to get the actual y coordinate.
 
