@@ -1,0 +1,99 @@
+Pl3xMap files are specifically designed to hold relevant information about a Minecraft region in order to display data on the map with cannot be obtained from a PNG/Webp image.
+
+### Header
+
+The first 8 bytes of these files will always contain the Pl3xMap signature.
+
+The first 7 will always be `70 6C 33 78 6D 61 70` which can be decoded from HEX to DEC then ASCII to read as `pl3xmap`.
+
+```
+HEX:    70  6C  33  78  6D  61  70
+DEC:    112 108 51  120 109 97  112
+ASCII:  p   l   3   x   m   a   p
+```
+
+The last is the version of this file, currently `01`.
+
+### Body
+
+#### Region info
+
+The next 12 bytes are reserved for 3 integers representing the region x and z coordinates, followed by the region's minimum build height.
+
+```java
+int header  = 20;                        // the number of bytes to skip for the header
+int regionX = getInt(bytes, header);     // get integer starting at end of header
+int regionZ = getInt(bytes, header + 4); // get next integer (integers are 32 bits, so 4 bytes)
+int minY    = getInt(bytes, header + 8); // get next integer
+
+// convenience method to get an integer from a byte array at a specific position
+public int getInt(byte[] bytes, int position) {
+    int val = 0;
+    for (int i = 0; i < 4; i++) {
+        val |= (bytes[position + i] & 0xFF) << (i * 8);
+    }
+}
+```
+
+#### Block info
+
+All remaining bytes represent blocks in the region. Each block is a 32 bit packed integer.
+
+These blocks are arranged in order starting the the northwest corner of the region moving to the east moving south one block and back to the farthest west after reaching the farthest east block (described as `z * 512 + x`).
+
+```java
+int count = 0;
+for (int z = 0; z < 512; z++) {
+    for (int x = 0; x < 512; x++) {
+        int index = z * 512 + x;
+        System.out.println(index == count++); // will always output true
+    }
+}
+```
+
+You can get a block's packed integer from the file for a specific block with this formula
+```java
+int header = 20;                           // the number of bytes to skip for the header
+int index = ((z & 511) * 512 + (x & 511)); // get the index from world coordinates
+int position = header + index * 4;         // get start position of packed integer
+                                           // (4 because 32 bit integer is 4 bytes)
+int packed = getInt(position);             // getInt convenience method from above
+System.out.println(packed);                // outputs the packed integer
+```
+
+#### Packed Integer
+
+The packed integer contains the block, biome, and y coordinate. These are all integers after unpacking.
+
+The first 10 bits are the block.
+The next 10 bits are the biome.
+The remaining 12 bits are the y coordinate.
+
+To pack
+```java
+int packed = ((block & 1023) << 22) | ((biome & 1023) << 12) | (yPos & 4095)
+```
+
+To unpack
+```java
+int block = packed >> 22;
+int biome = (packed << 10) >> 22;
+int yPos = (packed << 20) >> 20;
+```
+
+#### Palette Indexes
+
+Both blocks and biomes are stored as their palette index. Indexes are built when the BlockInfo plugin loads and stored into separate files.
+
+Block indexes are stored at `web/tiles/blocks.gz` globally.
+Biome indexes are stored at `web/tiles/world/biomes.gz` per world.
+
+The palettes are simply json files with key->value pairs of a unique index and name.
+
+#### Y Coordinate
+
+The y coordinate is offset with the region's minimum build height. You can obtain the minimum build height from the region section of the file (explained above). Once you have both values you can simply add them together to get the actual y coordinate.
+
+```java
+int y = yPos + minY;
+```
