@@ -67,9 +67,16 @@ System.out.println(packed);                // outputs the packed integer
 
 The packed integer contains the block, biome, and y coordinate. These are all integers after being unpacked.
 
-The first 10 bits are the block.
-The next 10 bits are the biome.
+The first 10 bits are the block.  
+The next 10 bits are the biome.  
 The remaining 12 bits are the y coordinate.
+
+```
+11111111111111111111111111111111 - 32 bits
+1111111111                       - 10 bits (block)
+          1111111111             - 10 bits (biome)
+                    111111111111 - 12 bits (yPos)
+```
 
 To pack
 ```java
@@ -87,7 +94,7 @@ int yPos = (packed << 20) >> 20;
 
 Both blocks and biomes are stored as their palette index. Indexes are built when the BlockInfo plugin loads and stores the data in separate files.
 
-Block indexes are stored at `web/tiles/blocks.gz` globally.
+Block indexes are stored at `web/tiles/blocks.gz` globally.  
 Biome indexes are stored at `web/tiles/world/biomes.gz` per world.
 
 The palettes are simply JSON files with key->value pairs of a unique index and name.
