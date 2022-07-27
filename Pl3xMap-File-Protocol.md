@@ -21,7 +21,7 @@ The last byte is the version of this file (currently `01`).
 The next 12 bytes are reserved for 3 integers; The x and z coordinates of a region followed by the region's minimum build height.
 
 ```java
-int header  = 20;                        // the number of bytes to skip for the header
+int header  = 8;                         // the number of bytes to skip for the header
 int regionX = getInt(bytes, header);     // get integer starting at the end of header
 int regionZ = getInt(bytes, header + 4); // get next integer (integers are 32 bits, so 4 bytes)
 int minY    = getInt(bytes, header + 8); // get next integer
@@ -32,6 +32,7 @@ public int getInt(byte[] bytes, int position) {
     for (int i = 0; i < 4; i++) {
         val |= (bytes[position + i] & 0xFF) << (i * 8);
     }
+    return val;
 }
 ```
 
@@ -54,7 +55,7 @@ for (int z = 0; z < 512; z++) {
 You can get a packed integer for a specific block from the file with this formula.
 
 ```java
-int header = 20;                           // the number of bytes to skip for the header
+int header = 20;                           // the number of bytes to skip for the header and region data
 int index = ((z & 511) * 512 + (x & 511)); // get the index from world coordinates
 int position = header + index * 4;         // get the start position of a packed integer
                                            // (4 because 32 bit integer is 4 bytes)
