@@ -59,7 +59,7 @@ int header = 20;                           // the number of bytes to skip for th
 int index = ((z & 511) * 512 + (x & 511)); // get the index from world coordinates
 int position = header + index * 4;         // get the start position of a packed integer
                                            // (4 because 32 bit integer is 4 bytes)
-int packed = getInt(position);             // getInt convenience method from above
+int packed = getInt(bytes, position);      // getInt convenience method from above
 System.out.println(packed);                // outputs the packed integer
 ```
 
