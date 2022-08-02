@@ -32,6 +32,41 @@ MarkerOptions options = new MarkerOptions.Builder()
         .setTooltipOffset(Point.ZERO)
         .build();
 circle.setOptions(options);
+
+MarkerOptions options = new MarkerOptions(new Stroke(), new Fill(), new Tooltip());
+options.getTooltip()
+        .setType(Tooltip.Type.CLICK)
+        .setString("You clicked me!")
+        .setOffset(Point.ZERO);
+options.getStroke()
+        .setWeight(3)
+        .setColor(0xFF0000FF);
+options.getFill()
+        .setType(Fill.Type.EVENODD)
+        .setColor(0x330000FF);
+circle.setOptions(options);
+
+Stroke stroke = new Stroke()
+        .setWeight(3)
+        .setColor(0xFF0000FF);
+Fill fill = new Fill()
+        .setType(Fill.Type.EVENODD)
+        .setColor(0x330000FF);
+Tooltip tooltip = new Tooltip()
+        .setType(Tooltip.Type.CLICK)
+        .setString("You clicked me!")
+        .setOffset(Point.ZERO);
+MarkerOptions options = new MarkerOptions(stroke, fill, tooltip);
+circle.setOptions(options);
+
+Stroke stroke = new Stroke(3, 0xFF0000FF);
+Fill fill = new Fill(Fill.Type.EVENODD, 0x330000FF);
+Tooltip tooltip = new Tooltip(Tooltip.Type.CLICK, "You clicked me!", Point.ZERO);
+MarkerOptions options = new MarkerOptions(stroke, fill, tooltip);
+Circle circle = (Circle) new Circle()
+        .setCenter(new Point(10, 10))
+        .setRadius(10.0D)
+        .setOptions(options);
 ```
 
 ### JSON Structure
