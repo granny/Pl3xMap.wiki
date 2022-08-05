@@ -19,7 +19,7 @@ The circle marker is used to draw circles on the map.
 
 ```java
 Circle circle = new Circle(new Point(10, 10), 10.0D)
-    .setOptions(new Options.Builder()
+circle.setOptions(new Options.Builder()
         .setStrokeWeight(3)
         .setStrokeColor(0xFF0000FF)
         .setFillType(Fill.Type.EVENODD)
