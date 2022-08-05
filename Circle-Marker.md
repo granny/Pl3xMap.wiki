@@ -18,14 +18,14 @@ The circle marker is used to draw circles on the map.
 ### API Examples
 
 ```java
-Circle circle = new Circle(new Point(10, 10), 10.0D)
+Circle circle = new Circle(new Point(0, 0), 10.0D)
 circle.setOptions(new Options.Builder()
         .setStrokeWeight(3)
         .setStrokeColor(0xFF0000FF)
         .setFillType(Fill.Type.EVENODD)
         .setFillColor(0x330000FF)
         .setTooltipType(Tooltip.Type.CLICK)
-        .setTooltipString("You clicked me!")
+        .setTooltipString("You clicked a circle!")
         .setTooltipOffset(Point.ZERO)
         .build()
     );
