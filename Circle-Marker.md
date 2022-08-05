@@ -18,11 +18,8 @@ The circle marker is used to draw circles on the map.
 ### API Examples
 
 ```java
-Circle circle = new Circle.Builder()
-        .setCenter(new Point(10, 10))
-        .setRadius(10.0D)
-        .build();
-MarkerOptions options = new MarkerOptions.Builder()
+Circle circle = new Circle(new Point(10, 10), 10.0D)
+    .setOptions(new Options.Builder()
         .setStrokeWeight(3)
         .setStrokeColor(0xFF0000FF)
         .setFillType(Fill.Type.EVENODD)
@@ -30,43 +27,8 @@ MarkerOptions options = new MarkerOptions.Builder()
         .setTooltipType(Tooltip.Type.CLICK)
         .setTooltipString("You clicked me!")
         .setTooltipOffset(Point.ZERO)
-        .build();
-circle.setOptions(options);
-
-MarkerOptions options = new MarkerOptions(new Stroke(), new Fill(), new Tooltip());
-options.getTooltip()
-        .setType(Tooltip.Type.CLICK)
-        .setString("You clicked me!")
-        .setOffset(Point.ZERO);
-options.getStroke()
-        .setWeight(3)
-        .setColor(0xFF0000FF);
-options.getFill()
-        .setType(Fill.Type.EVENODD)
-        .setColor(0x330000FF);
-circle.setOptions(options);
-
-Stroke stroke = new Stroke()
-        .setWeight(3)
-        .setColor(0xFF0000FF);
-Fill fill = new Fill()
-        .setType(Fill.Type.EVENODD)
-        .setColor(0x330000FF);
-Tooltip tooltip = new Tooltip()
-        .setType(Tooltip.Type.CLICK)
-        .setString("You clicked me!")
-        .setOffset(Point.ZERO);
-MarkerOptions options = new MarkerOptions(stroke, fill, tooltip);
-circle.setOptions(options);
-
-Stroke stroke = new Stroke(3, 0xFF0000FF);
-Fill fill = new Fill(Fill.Type.EVENODD, 0x330000FF);
-Tooltip tooltip = new Tooltip(Tooltip.Type.CLICK, "You clicked me!", Point.ZERO);
-MarkerOptions options = new MarkerOptions(stroke, fill, tooltip);
-Circle circle = (Circle) new Circle()
-        .setCenter(new Point(10, 10))
-        .setRadius(10.0D)
-        .setOptions(options);
+        .build()
+    );
 ```
 
 ### JSON Structure
@@ -80,8 +42,8 @@ Extended JSON:
     10
   ],
   [
-    [3, -65536],
-    [1, 872349696],
+    [3, 4278190335],
+    [1, 855638271],
     [0, "You clicked a circle!", [0, 0]]
   ]
 ]
@@ -89,5 +51,5 @@ Extended JSON:
 
 Condensed JSON:
 ```json
-["circ",[[0,0],10],[[3,-65536],[1,872349696],[0,"You clicked a circle!",[0,0]]]]
+["circ",[[0,0],10],[[3,4278190335],[1,855638271],[0,"You clicked a circle!",[0,0]]]]
 ```
