@@ -3,3 +3,8 @@
 * [[Pl3xMap File Protocol|Pl3xMap-File-Protocol]]
 * [[Marker API|Marker-API]]
   * [[Circle|Circle-Marker]]
+  * [[Ellipse|Ellipse-Marker]]
+  * [[Icon|Icon-Marker]]
+  * [[Polygon|Polygon-Marker]]
+  * [[Polyline|Polyline-Marker]]
+  * [[Rectangle|Rectangle-Marker]]
