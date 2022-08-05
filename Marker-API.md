@@ -11,7 +11,7 @@ Here we will describe the various marker types and how to use them.
 
 ### Marker Options
 
-Every marker has the ability to have extra options added to them. These are common among all markers, so they have been separated into their own MarkerOptions class.
+Every marker has the ability to have extra options added to them. These are common among all markers, so they have been separated into their own `Options` class.
 
 There are 3 basic parts to these options: stroke, fill, tooltip.
 
