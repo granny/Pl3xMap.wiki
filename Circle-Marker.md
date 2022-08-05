@@ -4,7 +4,7 @@ The circle marker is used to draw circles on the map.
 
 * `center` - the location on the map (Point)
 * `radius` - radius of the circle (double)
-* `options`* - options for drawing the circle (MarkerOptions)  
+* `options`* - options for drawing the circle (Options)  
 *_if options are not provided (or set to null) then the following default options will be used:_
     * `stroke`
       * `weight`: `3`
