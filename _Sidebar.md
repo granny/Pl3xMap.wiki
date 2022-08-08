@@ -1,5 +1,4 @@
 * [[Home|Home]]
-
 * Server Admins:
   * [[Installation|Installation]]
   * [[Commands and Permissions|Commands-and-Permissions]]
@@ -11,7 +10,6 @@
   * [[Reverse Proxies|Reverse-Proxies]]
   * [[Generate Color Lists|Generate-Color-Lists]]
   * [[Common Questions (FAQ)|Common-Questions]]
-
 * Developers:
   * [[Pl3xMap File Protocol|Pl3xMap-File-Protocol]]
   * [[Marker API|Marker-API]]
