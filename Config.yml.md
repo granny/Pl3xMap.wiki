@@ -67,7 +67,7 @@ This section holds all the plugin's global settings.
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## settings.debug-mode
-Default value: `false`
+**Default value**: `false`
 
 When set to true, extra data will be printed to the console/logs.
 
@@ -76,7 +76,7 @@ Use this when trying to hunt down bugs.
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## settings.language-file
-Default value: `lang-en.yml`
+**Default value**: `lang-en.yml`
 
 This selects the language file to use from the `locales/` directory.
 
@@ -90,7 +90,7 @@ Various settings for the web directory.
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## settings.web-directory.path
-Default value: `web`
+**Default value**: `web`
 
 This is the directory where all the plugin's website files are located.
 
@@ -99,7 +99,7 @@ This is a relative path, unless it starts with `/` in which case it will be abso
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## settings.web-directory.read-only
-Default value: `false`
+**Default value**: `false`
 
 When set to true, the plugin will not try to overwrite the contents of the `web` directory.
 
@@ -108,7 +108,7 @@ Use this when you make your own edits to the contents of the web directory. But 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## settings.web-directory.tile-format
-Default value: `png`
+**Default value**: `png`
 
 This controls the format of the tile images used in the map.
 
@@ -122,7 +122,7 @@ Various settings for the internal web server
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## settings.internal-webserver.enabled
-Default value: `true`
+**Default value**: `true`
 
 Whether or not the internal web server should run.
 
@@ -131,7 +131,7 @@ Disable this if you want to use an external server without being a reverse proxy
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## settings.internal-webserver.bind
-Default value: `0.0.0.0`
+**Default value**: `0.0.0.0`
 
 This is the IP of the interface you want the internal web server to bind to.
 
@@ -142,7 +142,7 @@ Warning: If you don't understand what this is, leave it set to `0.0.0.0`
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## settings.internal-webserver.port
-Default value: `8080`
+**Default value**: `8080`
 
 This is the port the internal web server listens on.
 
@@ -165,7 +165,7 @@ The default section. Settings here will be applied to **all worlds**
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.enabled
-Default value: `false`
+**Default value**: `false`
 
 This controls if all worlds are enabled or not by default.
 
@@ -180,30 +180,37 @@ Set this to `true` if you have a few worlds, or want the majority to be enabled 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.render.renderers
+**Default value**: `[basic, biomes]`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.render.render-threads
+**Default value**: `-1`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.render.biome-blend
+**Default value**: `2`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.render.skylight
+**Default value**: `5`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.render.translucent-fluids
+**Default value**: `true`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.render.translucent-glass
+**Default value**: `true`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.render.heightmap-type
+**Default value**: `MODERN`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
@@ -212,10 +219,12 @@ Set this to `true` if you have a few worlds, or want the majority to be enabled 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.render.background.interval
+**Default value**: `5`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.render.background.max-chunks-per-interval
+**Default value**: `1024`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
@@ -224,14 +233,17 @@ Set this to `true` if you have a few worlds, or want the majority to be enabled 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.ui.blockinfo
+**Default value**: `true`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.ui.coords
+**Default value**: `true`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.ui.link
+**Default value**: `true`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
@@ -240,14 +252,17 @@ Set this to `true` if you have a few worlds, or want the majority to be enabled 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.zoom.default
+**Default value**: `0`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.zoom.max-out
+**Default value**: `3`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.zoom.max-in
+**Default value**: `2`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
@@ -256,6 +271,7 @@ Set this to `true` if you have a few worlds, or want the majority to be enabled 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.markers.update-interval
+**Default value**: `5`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
@@ -264,10 +280,12 @@ Set this to `true` if you have a few worlds, or want the majority to be enabled 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.player-tracker.enabled
+**Default value**: `true`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.player-tracker.interval
+**Default value**: `1`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
@@ -276,10 +294,12 @@ Set this to `true` if you have a few worlds, or want the majority to be enabled 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.player-tracker.controls.show
+**Default value**: `true`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.player-tracker.controls.hidden
+**Default value**: `false`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
@@ -288,10 +308,12 @@ Set this to `true` if you have a few worlds, or want the majority to be enabled 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.player-tracker.layer.priority
+**Default value**: `0`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.player-tracker.layer.z-index
+**Default value**: `999`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
@@ -300,10 +322,12 @@ Set this to `true` if you have a few worlds, or want the majority to be enabled 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.player-tracker.hide-players.spectators
+**Default value**: `true`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.player-tracker.hide-players.invisible
+**Default value**: `true`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
@@ -312,18 +336,22 @@ Set this to `true` if you have a few worlds, or want the majority to be enabled 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.player-tracker.nameplate.enabled
+**Default value**: `true`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.player-tracker.nameplate.show-head
+**Default value**: `true`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.player-tracker.nameplate.show-armor
+**Default value**: `true`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.player-tracker.nameplate.show-health
+**Default value**: `true`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
