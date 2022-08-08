@@ -8,6 +8,7 @@
     * [[config.yml|config.yml]]
   * [[Language|Language]]
   * [[Internal vs External Web Server|Internal-vs-External-Web-Server]]
+  * [[Reverse Proxies|Reverse-Proxies]]
   * [[Generate Color Lists|Generate-Color-Lists]]
   * [[Common Questions (FAQ)|Common-Questions]]
 
