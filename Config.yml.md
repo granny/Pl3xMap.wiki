@@ -19,6 +19,46 @@ This page will explain all the options in the `config.yml` file
 <a href="#world-settings">world-settings</a>:
   <a href="#world-settingsdefault">default</a>:
     <a href="#world-settingsdefaultenabled">enabled</a>: false
+    <a href="#world-settingsdefaultrender">render</a>:
+      <a href="#world-settingsdefaultrenderrenderers">renderers</a>:
+      - basic
+      - biomes
+      <a href="#world-settingsdefaultrenderrender-threads">render-threads</a>: -1
+      <a href="#world-settingsdefaultrenderbiome-blend">biome-blend</a>: 2
+      <a href="#world-settingsdefaultrenderskylight">skylight</a>: 5
+      <a href="#world-settingsdefaultrendertranslucent-fluids">translucent-fluids</a>: true
+      <a href="#world-settingsdefaultrendertranslucent-glass">translucent-glass</a>: true
+      <a href="#world-settingsdefaultrenderheightmap-type">heightmap-type</a>: MODERN
+      <a href="#world-settingsdefaultrenderbackground">background</a>:
+        <a href="#world-settingsdefaultrenderbackgroundinterval">interval</a>: 5
+        <a href="#world-settingsdefaultrenderbackgroundmax-chunks-per-interval">max-chunks-per-interval</a>: 1024
+    <a href="#world-settingsdefaultui">ui</a>:
+      <a href="#world-settingsdefaultuiblockinfo">blockinfo</a>: bottomleft
+      <a href="#world-settingsdefaultuicoords">coords</a>: bottomcenter
+      <a href="#world-settingsdefaultuilink">link</a>: bottomright
+    <a href="#world-settingsdefaultzoom">zoom</a>:
+      <a href="#world-settingsdefaultzoomdefault">default</a>: 0
+      <a href="#world-settingsdefaultzoommax-out">max-out</a>: 3
+      <a href="#world-settingsdefaultzoommax-in">max-in</a>: 2
+    <a href="#world-settingsdefaultmarkers">markers</a>:
+      <a href="#world-settingsdefaultmarkersupdate-interval">update-interval</a>: 5
+    <a href="#world-settingsdefaultplayer-tracker">player-tracker</a>:
+      <a href="#world-settingsdefaultplayer-trackerenabled">enabled</a>: true
+      <a href="#world-settingsdefaultplayer-trackerinterval">interval</a>: 1
+      <a href="#world-settingsdefaultplayer-trackercontrols">controls</a>:
+        <a href="#world-settingsdefaultplayer-trackercontrolsshow">show</a>: true
+        <a href="#world-settingsdefaultplayer-trackercontrolshidden">hidden</a>: false
+      <a href="#world-settingsdefaultplayer-trackerlayer">layer</a>:
+        <a href="#world-settingsdefaultplayer-trackerlayerpriority">priority</a>: 2
+        <a href="#world-settingsdefaultplayer-trackerlayerz-index">z-index</a>: 2
+      <a href="#world-settingsdefaultplayer-trackerhide-players">hide-players</a>:
+        <a href="#world-settingsdefaultplayer-trackerhide-playersspectators">spectators</a>: true
+        <a href="#world-settingsdefaultplayer-trackerhide-playersinvisible">invisible</a>: true
+      <a href="#world-settingsdefaultplayer-trackernameplate">nameplate</a>:
+        <a href="#world-settingsdefaultplayer-trackernameplateenabled>enabled</a>: true
+        <a href="#world-settingsdefaultplayer-trackernameplateshow-head">show-head</a>: true
+        <a href="#world-settingsdefaultplayer-trackernameplateshow-armor">show-armor</a>: true
+        <a href="#world-settingsdefaultplayer-trackernameplateshow-health">show-health</a>: true
 </pre>
 
 ## settings
@@ -132,6 +172,158 @@ This controls if all worlds are enabled or not by default.
 Set this to `false` if you have many worlds, but only want a few to be enabled using overrides.
 
 Set this to `true` if you have a few worlds, or want the majority to be enabled and a few disabled using overrides.
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.render
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.render.renderers
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.render.render-threads
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.render.biome-blend
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.render.skylight
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.render.translucent-fluids
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.render.translucent-glass
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.render.heightmap-type
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.render.background
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.render.background.interval
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.render.background.max-chunks-per-interval
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.ui
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.ui.blockinfo
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.ui.coords
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.ui.link
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.zoom
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.zoom.default
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.zoom.max-out
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.zoom.max-in
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.markers
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.markers.update-interval
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker.enabled
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker.interval
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker.controls
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker.controls.show
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker.controls.hidden
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker.layer
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker.layer.priority
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker.layer.z-index
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker.hide-players
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker.hide-players.spectators
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker.hide-players.invisible
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker.nameplate
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker.nameplate.enabled
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker.nameplate.show-head
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker.nameplate.show-armor
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.player-tracker.nameplate.show-health
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
