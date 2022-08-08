@@ -49,8 +49,8 @@ This page will explain all the options in the `config.yml` file
         <a href="#world-settingsdefaultplayer-trackercontrolsshow">show</a>: true
         <a href="#world-settingsdefaultplayer-trackercontrolshidden">hidden</a>: false
       <a href="#world-settingsdefaultplayer-trackerlayer">layer</a>:
-        <a href="#world-settingsdefaultplayer-trackerlayerpriority">priority</a>: 2
-        <a href="#world-settingsdefaultplayer-trackerlayerz-index">z-index</a>: 2
+        <a href="#world-settingsdefaultplayer-trackerlayerpriority">priority</a>: 0
+        <a href="#world-settingsdefaultplayer-trackerlayerz-index">z-index</a>: 999
       <a href="#world-settingsdefaultplayer-trackerhide-players">hide-players</a>:
         <a href="#world-settingsdefaultplayer-trackerhide-playersspectators">spectators</a>: true
         <a href="#world-settingsdefaultplayer-trackerhide-playersinvisible">invisible</a>: true
