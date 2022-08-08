@@ -1,5 +1,5 @@
 * [[Home|Home]]
-* Server Admins:
+* **Server Admins**:
   * [[Installation|Installation]]
   * [[Commands and Permissions|Commands-and-Permissions]]
   * [[Configuration|Configuration]]
@@ -10,7 +10,7 @@
   * [[Reverse Proxies|Reverse-Proxies]]
   * [[Generate Color Lists|Generate-Color-Lists]]
   * [[Common Questions (FAQ)|Common-Questions]]
-* Developers:
+* **Plugin Developers**:
   * [[Pl3xMap File Protocol|Pl3xMap-File-Protocol]]
   * [[Marker API|Marker-API]]
     * [[Circle|Circle-Marker]]
