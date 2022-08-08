@@ -59,6 +59,14 @@ This page will explain all the options in the `config.yml` file
         <a href="#world-settingsdefaultplayer-trackernameplateshow-head">show-head</a>: true
         <a href="#world-settingsdefaultplayer-trackernameplateshow-armor">show-armor</a>: true
         <a href="#world-settingsdefaultplayer-trackernameplateshow-health">show-health</a>: true
+  <a href="#world-settingsworld">world</a>:
+    <a href="#world-settingsworldenabled">enabled</a>: true
+  <a href="#world-settingsworld_nether">world_nether</a>:
+    <a href="#world-settingsworld_netherrender">render</a>:
+      <a href="#world-settingsworld_netherrenderskylight">skylight</a>: 10
+  <a href="#world-settingsworld_the_end">world_the_end</a>:
+    <a href="#world-settingsworld_the_endrender">render</a>:
+      <a href="#world-settingsworld_the_endrenderskylight">skylight</a>: 10
 </pre>
 
 ## settings
@@ -352,6 +360,41 @@ Set this to `true` if you have a few worlds, or want the majority to be enabled 
 
 ## world-settings.default.player-tracker.nameplate.show-health
 **Default value**: `true`
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.world
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.world.enabled
+**Default value**: `true`
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.world_nether
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.world_nether.render:
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.world_nether.render.skylight
+**Default value**: `10`
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.world_the_end
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.world_the_end.render
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.world_the_end.render.skylight
+**Default value**: `10`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
