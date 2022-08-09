@@ -1,6 +1,6 @@
 Installing Pl3xMap is quite easy,
 
-**1.** Download the Pl3xMap .jar file [here](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+<        >**1.** Download the Pl3xMap .jar file [here](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 **2.** Place the .jar file in your server's `plugins` directory
 
