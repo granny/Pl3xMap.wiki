@@ -3,7 +3,7 @@ Installing Pl3xMap is quite easy.
 1) Download the plugin jar and place it in your server's `plugins` directory.
 2) Start your server to let all the default configs and web files generate.
 3) Edit the configuration to your liking.
-4) Restart your server to ensure changes go into effect.<br>(a reload might not be sufficient enough depending on the changes you've made, so just do a /stop and start it back up)
+4) Restart your server to ensure changes go into effect. (a reload might not be sufficient enough depending on the changes you've made, so just do a /stop and start it back up)
 5) Be sure you check the console/logs to ensure everything worked and no errors were present during startup.
 
 Once you've followed the steps above, you can access your newly set-up map by opening `http://your-ip:port` in your browser. Your ip being the ip/domain you use to connect to your server, and the port being the one set in `config.yml`.
