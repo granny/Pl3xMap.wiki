@@ -7,7 +7,7 @@ Installing Pl3xMap is quite easy, follow the steps below!
    `3.` (Re)start your server to generate the **Pl3xMap** directory
 
    `4.` Open a port to allow Pl3xMap to run it's web server, or request your hosting company to open it for you.
->          _note: Pl3xMap uses port **<port>** by default, this can be changed in the config.yml_
+*           _note: Pl3xMap uses port **<port>** by default, this can be changed in the config.yml_
 
    `5.` Edit the configuration files to your liking, and use **/Pl3xMap reload** to apply your changes.
->          _note: some changes may not be applied by using the reload command, you may need to restart your server._
+*           _note: some changes may not be applied by using the reload command, you may need to restart your server._
