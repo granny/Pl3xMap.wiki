@@ -185,20 +185,39 @@ Set this to `true` if you have a few worlds, or want the majority to be enabled 
 
 ## world-settings.default.render
 
+This section holds settings about how to render your map.
+
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.render.renderers
 **Default value**: `[basic, biomes]`
+
+Here is where you choose which renderer types to use. Each renderer creates a different type of map. There are 2 built in renderer types, `basic` and `biomes`.
+
+The `basic` renderer will draw the highest layer of blocks of your world.
+
+The `biomes` renderer will draw the biome at the highest block of your world.
+
+Addons have the ability to add more renderer types to Pl3xMap, such as the Inhabited addon.
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.render.render-threads
 **Default value**: `-1`
 
+This controls how many threads renders will use to render your map. By default, Pl3xMap will use 50% of your available CPU threads (value `-1`). On some weaker/overloaded server this may prove to be too much, so you have the ability to set a lower value here.
+
+Warning: Do not set this too high, or you may lock up your server and cause it to crash. Pl3xMap _will_ use everything you allow it to use.
+
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.render.biome-blend
 **Default value**: `2`
+
+<img align="right" src="https://i.imgur.com/b3GRbms.png">
+
+This controls how much grass/foliage/water colors blend with each other at biome edges. This value is in number of blocks in an apothem around each block. Example, the default value of 2 will merge the colors in a 5x5 area.
+<br clear="right">
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
