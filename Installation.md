@@ -12,7 +12,7 @@ Once you've followed the steps above, you can access your newly set-up map by op
 
 | ⚠️ Note ⚠️ |
 | :---: |
-| _Pl3xMap uses port 8080 by default, this can be changed in the `config.yml` file<br>Some server hosts may have port restrictions. It is up to _you_ to contact your host to find out what ports you have available to you._ |
+| _Pl3xMap uses port 8080 by default, this can be changed in the `config.yml` file<br>Some server hosts may have port restrictions. It is up to _you_ to<br>contact your host to find out what ports you have available to you._ |
 
 </div>
 
