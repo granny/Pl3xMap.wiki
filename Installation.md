@@ -12,5 +12,5 @@ Installing Pl3xMap is quite easy,
    `5.` Edit the configuration files to your liking, and use **/Pl3xMap reload** to apply your changes.  
          _note: some changes may not be applied by using the reload command, you may need to restart your server._
 
-Once done, you can access your newly set-up map by opening http://<your-ip>:<port>  
+Once done, you can access your newly set-up map by opening http://your-ip:port  
 Your ip being the ip/domain you use to connect to your server, and the port being the one set in config.yml
