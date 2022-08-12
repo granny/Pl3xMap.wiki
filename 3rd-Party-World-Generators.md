@@ -1,8 +1,6 @@
 Pl3xMap does support 3rd party world generators, like Terra, with a bit of manual setup.
 
-This guide will go over how to manually setup Pl3xMap to work with Terra.
-
-### Biomes
+### Terra Biomes
 
 Terra comes with a large amount of custom biomes that the map will not understand or render. You can see this as a fully blank/black map on the biomes renderer. To fix this, you will need to add all the custom biomes and their colors to the `advanced.yml` file in the `settings.colors.biomes` section.
 
