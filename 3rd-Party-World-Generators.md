@@ -10,6 +10,6 @@ You can get most (if not all) of the data from inside the pack's zip file in the
 
 Here is a compilation of lists already made for you for certain Terra Packs. If you make a list, feel free to add it to the table.
 
-| Terra Pack | Pl3xMap List | Creator |
-| --- | --- | --- |
-| [Overworld Pack](https://terra.polydev.org/config/community-packs.html#overworld-pack) | https://pastebin.com/isXjFkG7 | [BillyGalbreath](https://github.com/BillyGalbreath) |
+| Terra Pack | Pl3xMap List |
+| --- | --- |
+| [Overworld Pack](https://terra.polydev.org/config/community-packs.html#overworld-pack) | https://pastebin.com/isXjFkG7 |
