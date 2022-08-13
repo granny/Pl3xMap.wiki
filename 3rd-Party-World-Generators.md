@@ -1,4 +1,4 @@
-Pl3xMap does support 3rd party world generators, like Terra, with a bit of manual setup.
+Pl3xMap does support 3rd party world generators, like Terra and Terralith, with a bit of manual setup.
 
 ### Terra Biomes
 
@@ -11,3 +11,9 @@ Here is a compilation of lists already made for you for certain Terra Packs. If 
 | Terra Pack | Pl3xMap List |
 | --- | --- |
 | [Overworld Pack](https://terra.polydev.org/config/community-packs.html#overworld-pack) | https://pastebin.com/isXjFkG7 |
+
+### Terralith Biomes
+
+We are currently working on a list of colors for Terralith's custom biomes. This page will be updated when it is finished.
+
+https://pastebin.com/ZehgnLLq
