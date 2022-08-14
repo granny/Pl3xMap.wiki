@@ -250,11 +250,11 @@ Click on the screenshots for a larger view.
 <br clear="right">
 
 [<img align="right" src="https://i.imgur.com/MFilY2W.png" width="200">](https://i.imgur.com/MFilY2W.png)
-`MODERN` is a clearer, more detailed view of the heightmap. It correctly shows horizontal _and_ vertical height differences, unlike v1 did.
+`MODERN` is a clearer, more detailed view of the heightmap. It correctly shows vertical _and_ horizontal height differences, unlike v1 did.
 <br clear="right">
 
 [<img align="right" src="https://i.imgur.com/BLv0FDW.png" width="200">](https://i.imgur.com/BLv0FDW.png)
-`OLD_SCHOOL` is the old heightmap type from v1. It doesn't correctly draw vertical height differences, but we left it as an option because some people prefer it.
+`OLD_SCHOOL` is the old heightmap type from v1. It doesn't correctly draw horizontal height differences, but we left it as an option because some people prefer it.
 <br clear="right">
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
