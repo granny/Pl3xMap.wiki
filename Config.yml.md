@@ -239,6 +239,24 @@ This controls how much grass/foliage/water colors blend with each other at biome
 ## world-settings.default.render.heightmap-type
 **Default value**: `MODERN`
 
+This setting lets you choose what type of heightmap to render. There are 3 builtin types, `EVEN_ODD`, `MODERN`, and `OLD_SCHOOL`.
+
+We have an example addon that adds a few more heightmap types, too. Examples of those can be seen on the [project's README](https://github.com/BillyGalbreath/Pl3xMap/blob/v2/examples/heightmaps/README.md).
+
+Click on the screenshots for a larger view.
+
+[<img align="right" src="https://i.imgur.com/bSLMSP6.png" width="200">](https://i.imgur.com/bSLMSP6.png)
+`EVEN_ODD` will colors every other Y level a darker shade, similar to Dynmap's heightmap.
+<br clear="right">
+
+[<img align="right" src="https://i.imgur.com/MFilY2W.png" width="200">](https://i.imgur.com/MFilY2W.png)
+`MODERN` is a clearer, more detailed view of the heightmap. It correctly shows horizontal _and_ vertical height differences, unlike v1 did.
+<br clear="right">
+
+[<img align="right" src="https://i.imgur.com/BLv0FDW.png" width="200">](https://i.imgur.com/BLv0FDW.png)
+`OLD_SCHOOL` is the old heightmap type from v1. It doesn't correctly draw vertical height differences, but we left it as an option because some people prefer it.
+<br clear="right">
+
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
 ## world-settings.default.render.background
