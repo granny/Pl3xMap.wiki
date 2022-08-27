@@ -12,7 +12,7 @@
   * [[Generate Color Lists|Generate-Color-Lists]]
   * [[Common Questions (FAQ)|Common-Questions]]
 * **Plugin Developers**:
-  * [[Pl3xMap File Protocol|Pl3xMap-File-Protocol]]
+  * [[Pl3xMap API|Pl3xMap-API]]
   * [[Marker API|Marker-API]]
     * [[Circle|Circle-Marker]]
     * [[Ellipse|Ellipse-Marker]]
@@ -20,3 +20,4 @@
     * [[Polygon|Polygon-Marker]]
     * [[Polyline|Polyline-Marker]]
     * [[Rectangle|Rectangle-Marker]]
+  * [[Pl3xMap File Protocol|Pl3xMap-File-Protocol]]
