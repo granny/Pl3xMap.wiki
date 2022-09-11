@@ -12,8 +12,7 @@ Here is a compilation of lists already made for you for certain Terra Packs. If 
 | --- | --- |
 | [Overworld Pack](https://terra.polydev.org/config/community-packs.html#overworld-pack) | https://pastebin.com/isXjFkG7 |
 
-### Terralith Biomes
-
-We are currently working on a list of colors for Terralith's custom biomes. This page will be updated when it is finished.
-
-https://pastebin.com/ZehgnLLq
+### Other World Generator Datapacks
+|Pack | Pl3xMap List|
+|----|----|
+| [Terralith](https://www.planetminecraft.com/data-pack/terralith-overworld-evolved-100-biomes-caves-and-more/) | https://pastebin.com/r4QS18ey |
