@@ -81,8 +81,7 @@ There are specific sections for a variety of web servers.
 
 <!-- - [Apache2](#apache2) --->
 - [NGINX](#nginx)
-
-After the section for your web server is completed, follow [Enabling SSL](#enabling-ssl).
+- [Caddy](#caddy)
 
 <!-- ### Apache2
 
@@ -221,6 +220,34 @@ Start your Minecraft server and make sure nothing appears in `/path/to/your/serv
 
 Navigating to `http://YOUR_DOMAIN/` should show you the map.
 
+### Caddy
+
+This part of the guide will show you how to serve the map with Caddy without a reverse proxy.
+
+First install caddy and go through the initial setup: https://caddyserver.com/docs/, make sure to setup a caddyile.
+
+Add this snippet to your caddyfile:
+```caddyfile
+<YOUR_DOMAIN>
+root * <file_location> # location of your Pl3xmap files `/server_root/plugins/Pl3xMap/web` by default
+file_server
+@gz {
+	path *.gz
+}
+handle @gz {
+	header Content-Encoding gzip
+}
+```
+This will create a new site config for Pl3xMap. As usual, replace `<something>` with your own values.
+
+This will tell Caddy:  
+- What domain it should use.  
+- The folder where it should look for your files  
+- And finally how it should handle a few of Pl3xmap's special compressed files  
+
+Reload your caddyfile, navigating to `https://YOUR_DOMAIN/` should now show you the map.  
+Caddy will automatically handle the HTTPS authentication for your webpage,no need to setup SSL yourself!  
+
 ## Reverse Proxy
 
 "A reverse proxy is a server that sits in front of one or more web servers, intercepting requests from clients."  
@@ -238,8 +265,7 @@ There are specific sections for a variety of web servers.
 
 <!-- - [Apache2](#apache2-1) --->
 - [NGINX](#nginx-1)
-
-After the section for your web server is completed, follow [Enabling SSL](#enabling-ssl).
+- [Caddy](#caddy-1)
 
 <!-- ### Apache2
 
@@ -297,7 +323,9 @@ $ sudo systemctl restart apache2
 
 If there were no errors, restart Apache2 with this command. Start up your Minecraft server and make sure Pl3xMap's internal server is running.
 
-Navigating to `http://YOUR_DOMAIN/` should show you the map. -->
+Navigating to `http://YOUR_DOMAIN/` should show you the map. 
+
+After you've completed this, follow [Enabling SSL](#enabling-ssl). -->
 
 ### NGINX
 
@@ -377,6 +405,28 @@ $ sudo systemctl restart nginx
 Start your Minecraft server and make sure Pl3xMap's internal server is running.
 
 Navigating to `http://YOUR_DOMAIN/` should show you the map.
+
+After you've completed this, follow [Enabling SSL](#enabling-ssl). 
+
+### Caddy
+
+This part of the guide will show you how to serve the map with Caddy with a reverse proxy.
+
+First install caddy and go through the initial setup: https://caddyserver.com/docs/, make sure to setup a caddyile.
+
+Add this snippet to your caddyfile:
+```caddyfile
+<YOUR_DOMAIN>
+
+reverse_proxy 127.0.0.1:<pl3xmap_port>
+```
+This will create a new site config for Pl3xMap. As usual, replace `<something>` with your own values.
+
+
+Reload your caddyfile & start your Minecraft server, make sure Pl3xMap's internal server is running.  
+Navigating to `https://YOUR_DOMAIN/` should now show you the map.  
+Caddy will automatically handle the HTTPS authentication for your webpage, no need to setup SSL yourself!  
+
 
 ## Enabling SSL
 
