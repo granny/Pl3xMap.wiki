@@ -26,4 +26,6 @@
       * [[Fill|Fill-Option]]
       * [[Tooltip|Tooltip-Option]]
       * [[Popup|Popup-Option]]
+    * [[Point|Marker-Point]]
+    * [[Vector|Marker-Vector]]
   * [[Pl3xMap File Protocol|Pl3xMap-File-Protocol]]
