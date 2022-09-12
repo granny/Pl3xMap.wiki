@@ -2,7 +2,7 @@ The circle marker is used to draw circles on the map.
 
 ### API Components
 
-* `center` - the location on the map (Point)
+* `center` - the location on the map ([[Point|Marker-Point]])
 * `radius` - radius of the circle (double)
 * `options`* - options for drawing the circle ([[Options|Marker-Options]])
 
