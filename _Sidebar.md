@@ -31,6 +31,7 @@
       * [[Sender|Sender-Adapter]]
   * [[Marker API|Marker-API]]
     * [[Layers|Marker-Layers]]
+      * [[Player Layer|Player-Layer]]
       * [[Simple Layer|Simple-Layer]]
       * [[Spawn Layer|Spawn-Layer]]
       * [[World Border Layer|World-Border-Layer]]
