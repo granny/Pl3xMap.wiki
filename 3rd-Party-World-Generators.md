@@ -16,3 +16,5 @@ Here is a compilation of lists already made for you for certain Terra Packs. If 
 |Pack | Pl3xMap List|
 |----|----|
 | [Terralith](https://www.planetminecraft.com/data-pack/terralith-overworld-evolved-100-biomes-caves-and-more/) | https://pastebin.com/r4QS18ey |
+| [Incendium](https://www.planetminecraft.com/data-pack/incendium-nether-expansion/) |https://pastebin.com/3vLEZH13|
+| [Nullscape](https://www.planetminecraft.com/data-pack/nullscape/)|https://pastebin.com/pBYmfdh7|
