@@ -33,7 +33,7 @@ This page will explain all the options in the `config.yml` file
         <a href="#world-settingsdefaultrenderbackgroundinterval">interval</a>: 5
         <a href="#world-settingsdefaultrenderbackgroundmax-chunks-per-interval">max-chunks-per-interval</a>: 1024
     <a href="#world-settingsdefaultui">ui</a>:
-      <a href="#world-settingsdefaultuidisplay-name">display-name</a>: <world>
+      <a href="#world-settingsdefaultuidisplay-name">display-name</a>: &lt;world&gt;
       <a href="#world-settingsdefaultuiorder">order</a>: 0
       <a href="#world-settingsdefaultuiattribution">attribution</a>: false
       <a href="#world-settingsdefaultuiblockinfo">blockinfo</a>: bottomleft
