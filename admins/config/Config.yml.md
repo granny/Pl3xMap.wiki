@@ -33,6 +33,9 @@ This page will explain all the options in the `config.yml` file
         <a href="#world-settingsdefaultrenderbackgroundinterval">interval</a>: 5
         <a href="#world-settingsdefaultrenderbackgroundmax-chunks-per-interval">max-chunks-per-interval</a>: 1024
     <a href="#world-settingsdefaultui">ui</a>:
+      <a href="#world-settingsdefaultuidisplay-name">display-name</a>: <world>
+      <a href="#world-settingsdefaultuiorder">order</a>: 0
+      <a href="#world-settingsdefaultuiattribution">attribution</a>: false
       <a href="#world-settingsdefaultuiblockinfo">blockinfo</a>: bottomleft
       <a href="#world-settingsdefaultuicoords">coords</a>: bottomcenter
       <a href="#world-settingsdefaultuilink">link</a>: bottomright
@@ -41,32 +44,27 @@ This page will explain all the options in the `config.yml` file
       <a href="#world-settingsdefaultzoommax-out">max-out</a>: 3
       <a href="#world-settingsdefaultzoommax-in">max-in</a>: 2
     <a href="#world-settingsdefaultmarkers">markers</a>:
-      <a href="#world-settingsdefaultmarkersupdate-interval">update-interval</a>: 5
-    <a href="#world-settingsdefaultplayer-tracker">player-tracker</a>:
-      <a href="#world-settingsdefaultplayer-trackerenabled">enabled</a>: true
-      <a href="#world-settingsdefaultplayer-trackerinterval">interval</a>: 1
-      <a href="#world-settingsdefaultplayer-trackercontrols">controls</a>:
-        <a href="#world-settingsdefaultplayer-trackercontrolsshow">show</a>: true
-        <a href="#world-settingsdefaultplayer-trackercontrolshidden">hidden</a>: false
-      <a href="#world-settingsdefaultplayer-trackerlayer">layer</a>:
-        <a href="#world-settingsdefaultplayer-trackerlayerpriority">priority</a>: 0
-        <a href="#world-settingsdefaultplayer-trackerlayerz-index">z-index</a>: 999
-      <a href="#world-settingsdefaultplayer-trackerhide-players">hide-players</a>:
-        <a href="#world-settingsdefaultplayer-trackerhide-playersspectators">spectators</a>: true
-        <a href="#world-settingsdefaultplayer-trackerhide-playersinvisible">invisible</a>: true
-      <a href="#world-settingsdefaultplayer-trackernameplate">nameplate</a>:
-        <a href="#world-settingsdefaultplayer-trackernameplateenabled>enabled</a>: true
-        <a href="#world-settingsdefaultplayer-trackernameplateshow-head">show-head</a>: true
-        <a href="#world-settingsdefaultplayer-trackernameplateshow-armor">show-armor</a>: true
-        <a href="#world-settingsdefaultplayer-trackernameplateshow-health">show-health</a>: true
+      <a href="#world-settingsdefaultmarkersspawn">spawn</a>:
+        <a href="#world-settingsdefaultmarkersspawnenabled">enabled</a>: true
+      <a href="#world-settingsdefaultmarkersworldborder">worldborder</a>:
+        <a href="#world-settingsdefaultmarkersworldborderenabled">enabled</a>: true
   <a href="#world-settingsworld">world</a>:
     <a href="#world-settingsworldenabled">enabled</a>: true
+    <a href="#world-settingsworldui">ui</a>:
+      <a href="#world-settingsworlduidisplay-name">display-name</a>: Overworld
+      <a href="#world-settingsworlduiorder">order</a>: 0
   <a href="#world-settingsworld_nether">world_nether</a>:
     <a href="#world-settingsworld_netherrender">render</a>:
       <a href="#world-settingsworld_netherrenderskylight">skylight</a>: 10
+    <a href="#world-settingsworld_netherui">ui</a>:
+      <a href="#world-settingsworld_netheruidisplay-name">display-name</a>: Nether
+      <a href="#world-settingsworld_netheruiorder">order</a>: 1
   <a href="#world-settingsworld_the_end">world_the_end</a>:
     <a href="#world-settingsworld_the_endrender">render</a>:
       <a href="#world-settingsworld_the_endrenderskylight">skylight</a>: 10
+    <a href="#world-settingsworld_the_endui">ui</a>:
+      <a href="#world-settingsworld_the_enduidisplay-name">display-name</a>: The End
+      <a href="#world-settingsworld_the_enduiorder">order</a>: 2
 </pre>
 
 ## settings
@@ -132,7 +130,7 @@ Various settings for the internal web server
 ## settings.internal-webserver.enabled
 **Default value**: `true`
 
-Whether or not the internal web server should run.
+Whether the internal web server should run.
 
 Disable this if you want to use an external server without being a reverse proxy (apache/nginx/etc).
 
@@ -277,6 +275,21 @@ Click on the screenshots for a larger view.
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
+## world-settings.default.ui.display-name
+**Default value**: `<world>`
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.ui.order
+**Default value**: `0`
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.default.ui.attribution
+**Default value**: `true`
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
 ## world-settings.default.ui.blockinfo
 **Default value**: `true`
 
@@ -315,87 +328,20 @@ Click on the screenshots for a larger view.
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
-## world-settings.default.markers.update-interval
-**Default value**: `5`
+## world-settings.default.markers.spawn
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
-## world-settings.default.player-tracker
-
-<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
-
-## world-settings.default.player-tracker.enabled
+## world-settings.default.markers.spawn.enabled
 **Default value**: `true`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
-## world-settings.default.player-tracker.interval
-**Default value**: `1`
+## world-settings.default.markers.worldborder
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
-## world-settings.default.player-tracker.controls
-
-<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
-
-## world-settings.default.player-tracker.controls.show
-**Default value**: `true`
-
-<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
-
-## world-settings.default.player-tracker.controls.hidden
-**Default value**: `false`
-
-<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
-
-## world-settings.default.player-tracker.layer
-
-<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
-
-## world-settings.default.player-tracker.layer.priority
-**Default value**: `0`
-
-<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
-
-## world-settings.default.player-tracker.layer.z-index
-**Default value**: `999`
-
-<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
-
-## world-settings.default.player-tracker.hide-players
-
-<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
-
-## world-settings.default.player-tracker.hide-players.spectators
-**Default value**: `true`
-
-<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
-
-## world-settings.default.player-tracker.hide-players.invisible
-**Default value**: `true`
-
-<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
-
-## world-settings.default.player-tracker.nameplate
-
-<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
-
-## world-settings.default.player-tracker.nameplate.enabled
-**Default value**: `true`
-
-<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
-
-## world-settings.default.player-tracker.nameplate.show-head
-**Default value**: `true`
-
-<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
-
-## world-settings.default.player-tracker.nameplate.show-armor
-**Default value**: `true`
-
-<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
-
-## world-settings.default.player-tracker.nameplate.show-health
+## world-settings.default.markers.worldborder.enabled
 **Default value**: `true`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
@@ -406,6 +352,20 @@ Click on the screenshots for a larger view.
 
 ## world-settings.world.enabled
 **Default value**: `true`
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.world.ui
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.world.ui.display-name
+**Default value**: `Overworld`
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.world.ui.order
+**Default value**: `0`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
@@ -422,6 +382,20 @@ Click on the screenshots for a larger view.
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
+## world-settings.world_nether.ui
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.world_nether.ui.display-name
+**Default value**: `Nether`
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.world_nether.ui.order
+**Default value**: `1`
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
 ## world-settings.world_the_end
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
@@ -432,6 +406,20 @@ Click on the screenshots for a larger view.
 
 ## world-settings.world_the_end.render.skylight
 **Default value**: `10`
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.world_the_end.ui
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.world_the_end.ui.display-name
+**Default value**: `The End`
+
+<div align="right"><sub><a href="#configyml">back to top</a></sub></div>
+
+## world-settings.world_the_end.ui.order
+**Default value**: `2`
 
 <div align="right"><sub><a href="#configyml">back to top</a></sub></div>
 
