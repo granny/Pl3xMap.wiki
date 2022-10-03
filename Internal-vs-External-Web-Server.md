@@ -229,7 +229,7 @@ First install caddy and go through the initial setup: https://caddyserver.com/do
 Add this snippet to your caddyfile:
 ```caddyfile
 <YOUR_DOMAIN>
-root * <file_location> # location of your Pl3xmap files `/server_root/plugins/Pl3xMap/web` by default
+root * /path/to/plugins/Pl3xMap/web
 file_server
 @gz {
 	path *.gz
