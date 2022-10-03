@@ -229,7 +229,7 @@ First install caddy and go through the initial setup: https://caddyserver.com/do
 Add this snippet to your caddyfile:
 ```caddyfile
 <YOUR_DOMAIN>
-root * /path/to/plugins/Pl3xMap/web
+root * </path/to/plugins/Pl3xMap/web>
 file_server
 @gz {
 	path *.gz
@@ -238,7 +238,7 @@ handle @gz {
 	header Content-Encoding gzip
 }
 ```
-This will create a new site config for Pl3xMap. As usual, replace `<something>` with your own values.
+This will create a new site config for Pl3xMap. Make sure to replace everything between angle brackets, `<something>`, with your own values.
 
 This will tell Caddy:  
 - What domain it should use.  
