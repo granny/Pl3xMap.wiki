@@ -439,7 +439,7 @@ You can get a free SSL certificate by running the commands below:
 ```sh
 $ sudo apt update
 $ sudo apt install certbot
-$ sudo cerbot --YOUR_WEBSERVER
+$ sudo certbot --YOUR_WEBSERVER
 ```
 
 Replace `YOUR_WEBSERVER` with the external web server you use. (`apache`, `nginx`, etc.)
