@@ -45,14 +45,15 @@ Use this snippet for your website-config:
 server {
   listen 80; # listens on port 80
   listen [::]:80; # listen to all addresses on port 80
+  server_name <YOUR_DOMAIN>; # the name (domain) of the server
 
   root /var/www/<YOUR_DOMAIN>; # sets the root dir
   index index.html; # the index file name
 
-  server_name <YOUR_DOMAIN>; # the name (domain) of the server
-
-  location / { # location of your files
-    try_files $uri $uri/ =404; # if location == null return 404
+  # Pl3xMap uses statically compressed files for extensive data
+  location ^~ \.gz$ {
+    gzip off; # Ensure nginx doesn't double-compress
+    add_header Content-Encoding gzip;
   }
 }
 ```
