@@ -10,7 +10,7 @@
 | `pl3xmap.command.show.others` | `/map show <player>` | `op` | Allows the user to show someone else on the map |
 | `pl3xmap.command.radiusrender` | `/map radiusrender <world> <radius> [center]` | `op` | Allows the user to initiate a radius render in a world |
 | `pl3xmap.command.fullrender` | `/map fullrender <world>` | `op` | Allows the user to initiate a full render of a world |
-| `pl3xmap.command.resetmap` | `/map resetmap <world> | `op` | Allows a user to reset a map of a world (requires confirm permission) |
+| `pl3xmap.command.resetmap` | `/map resetmap <world>` | `op` | Allows a user to reset a map of a world (requires confirm permission) |
 | `pl3xmap.command.pauserender` | `/map pauserender <world>` | `op` | Allows a user to pause a render of a world |
 | `pl3xmap.command.cancelrender` | `/map cancelrender` | `op` | Allows a user to cancel a render of a world |
 | `pl3xmap.command.status` | `/map status <world> [type]` | `op` | Allows a user to view the status of a current render in progress |
