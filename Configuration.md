@@ -1,5 +1,7 @@
 #  Configuration File
 
+#  Page not finished
+
 # **Language**
 The language file to use from the locale folder.
  Example language-file: lang-en.yml
