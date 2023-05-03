@@ -1,8 +1,6 @@
-# Pl3xMap Integrations
+# Plugins/mods with native support for Pl3xMap
 
-## Plugins/mods with native support for Pl3xMap
-
-### [VanishNoPacket](https://github.com/mbax/VanishNoPacket)
+## [VanishNoPacket](https://github.com/mbax/VanishNoPacket)
 A vanish plugin.  
 
 Adds the ability to hide vanished players on Pl3xMap.
@@ -11,7 +9,7 @@ Pending https://github.com/mbax/VanishNoPacket/pull/727
 
 ***
 
-### [ChunkyBorder](https://github.com/pop4959/ChunkyBorder)
+## [ChunkyBorder](https://github.com/pop4959/ChunkyBorder)
 "An add-on for Chunky which lets you create and manage world borders." 
 
 Adds the ability to show worldborders created by ChunkyBorder on Pl3xMap.
@@ -20,16 +18,16 @@ Pending https://github.com/pop4959/ChunkyBorder/pull/56
 
 ***
 
-### [HuskHomes](https://github.com/WiIIiam278/HuskHomes2)
+## [HuskHomes](https://github.com/WiIIiam278/HuskHomes2)
 "A powerful, intuitive and flexible teleportation plugin for Spigot, Fabric & Sponge. Supports a range of teleportation commands, including homes, warps, teleport requests & more."
 
 Adds the ability to [display public homes & warp markers](https://william278.net/docs/huskhomes/map-hooks) on Pl3xMap.
 
 ***
 
-## Addons that add Pl3xmap support into other plugins/mods
+# Addons that add Pl3xmap support into other plugins/mods
 
-### [Pl3xMap-Claims](https://github.com/BillyGalbreath/Pl3xMap-Claims)
+## [Pl3xMap-Claims](https://github.com/BillyGalbreath/Pl3xMap-Claims)
 "Pl3xMap addon for various claim plugins"  
 
 Gives you the ability to display claim areas on Pl3xMap for the plugins that it supports.  
