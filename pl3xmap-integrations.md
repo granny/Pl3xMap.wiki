@@ -30,9 +30,9 @@ Adds the ability to [display public homes & warp markers](https://william278.net
 ## Addons that add Pl3xmap support into other plugins/mods
 
 ### [Pl3xMap-Claims](https://github.com/BillyGalbreath/Pl3xMap-Claims)
-Adds a Pl3xmap integration to an assortment of claims plugins.  
-Currently works with GriefPrevention, WorldGuard & ClaimChunk.
+"Pl3xMap addon for various claim plugins"  
 
-Gives you the ability to display claim areas on Pl3xMap.
+Gives you the ability to display claim areas on Pl3xMap for the plugins that it supports.
+Currently works with GriefPrevention, WorldGuard & ClaimChunk.
 
 
