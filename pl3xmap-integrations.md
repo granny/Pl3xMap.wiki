@@ -19,8 +19,9 @@ Pending https://github.com/pop4959/ChunkyBorder/pull/56
 ***
 
 ### [HuskHomes2](https://github.com/WiIIiam278/HuskHomes2)
-A teleportation plugin for homes, warps, public homes & teleport requests  
-What does it do? good question!
+A powerful, intuitive and flexible teleportation plugin for Spigot, Fabric & Sponge. Supports a range of teleportation commands, including homes, warps, teleport requests & more.
+
+Adds the ability to [display public homes & warp markers](https://william278.net/docs/huskhomes/map-hooks) on Pl3xMap.
 
 ***
 
