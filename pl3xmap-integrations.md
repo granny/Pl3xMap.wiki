@@ -1,0 +1,30 @@
+# Pl3xMap Integrations
+
+## Plugins/ mods with native support for Pl3xMap
+
+### [VanishNoPacket](https://github.com/mbax/VanishNoPacket)
+A vanish plugin.  
+Hide yourself on the Pl3xMap when vanishing.
+
+Pending https://github.com/mbax/VanishNoPacket/pull/727
+
+***
+
+### [ChunkyBorder](https://github.com/pop4959/ChunkyBorder)
+An add-on for Chunky which lets you create and manage world borders.  
+Show worlborders created by ChunkyBorder on Pl3xMap.
+
+Pending https://github.com/pop4959/ChunkyBorder/pull/56
+
+
+***
+
+## Addons that add Pl3xmap support into other plugins/ mods
+
+### [Pl3xMap-Claims](https://github.com/BillyGalbreath/Pl3xMap-Claims)
+Adds a Pl3xmap integration to an assortment of claims plugins.  
+Currently works with GriefPrevention, WorldGuard & ClaimChunk.
+
+Gives you the ability to display claim areas on Pl3xMap.
+
+
