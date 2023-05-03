@@ -23,7 +23,6 @@ Pending https://github.com/pop4959/ChunkyBorder/pull/56
 
 Adds the ability to [display public homes & warp markers](https://william278.net/docs/huskhomes/map-hooks) on Pl3xMap.
 
-***
 
 # Addons that add Pl3xmap support into other plugins/mods
 
