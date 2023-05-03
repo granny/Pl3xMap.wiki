@@ -12,7 +12,7 @@ Pending https://github.com/mbax/VanishNoPacket/pull/727
 
 ### [ChunkyBorder](https://github.com/pop4959/ChunkyBorder)
 An add-on for Chunky which lets you create and manage world borders.  
-Show worlborders created by ChunkyBorder on Pl3xMap.
+Show worldborders created by ChunkyBorder on Pl3xMap.
 
 Pending https://github.com/pop4959/ChunkyBorder/pull/56
 
@@ -24,7 +24,7 @@ What does it do? good question!
 
 ***
 
-## Addons that add Pl3xmap support into other plugins/ mods
+## Addons that add Pl3xmap support into other plugins/mods
 
 ### [Pl3xMap-Claims](https://github.com/BillyGalbreath/Pl3xMap-Claims)
 Adds a Pl3xmap integration to an assortment of claims plugins.  
