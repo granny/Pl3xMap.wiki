@@ -19,7 +19,7 @@ Pending https://github.com/pop4959/ChunkyBorder/pull/56
 ***
 
 ### [HuskHomes2](https://github.com/WiIIiam278/HuskHomes2)
-A teleportation plugin for homes, warps, public homes & teleport requests
+A teleportation plugin for homes, warps, public homes & teleport requests  
 What does it do? good question!
 
 ***
