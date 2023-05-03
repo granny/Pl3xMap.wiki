@@ -7,7 +7,7 @@ This list is fully configurable in the advanced.yml file, except a few special [
 This color list is derived from the actual game textures, which is why they look so good!  
 Every entry on the list is the average color of that corresponding block texture.
 
-This color list will need an update when Mojang adds new blocks to the game, or if you want to add colors for custo blocks.  
+This color list will need an update when Mojang adds new blocks to the game, or if you want to add colors for custom blocks.  
 This wiki page will outline how to generate these lists.  
 
 ## Why?
