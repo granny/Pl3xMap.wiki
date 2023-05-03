@@ -6,6 +6,7 @@
     * [[config.yml|config.yml]]
     * [[advanced.yml|advanced.yml]]
   * [[Language|Language]]
+  * [[Pl3xMap Integrations|pl3xmap-integrations]]
   * [[Internal, External and Reverse Proxy Web Servers|Internal,-External-and-Reverse-Proxy-Web-Servers]]
   * [[3rd Party World Generators|3rd Party World Generators]]
   * [[Generate Color Lists|Generate-Color-Lists]]
