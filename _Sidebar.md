@@ -2,9 +2,9 @@
 * **Server Admins**:
   * [[Installation|Installation]]
   * [[Commands and Permissions|Commands-and-Permissions]]
-  * [[Configuration|Configuration]]
-    * [[advanced.yml|advanced.yml]]
+  * **Configuration**
     * [[config.yml|config.yml]]
+    * [[advanced.yml|advanced.yml]]
   * [[Language|Language]]
   * [[Internal, External and Reverse Proxy Web Servers|Internal,-External-and-Reverse-Proxy-Web-Servers]]
   * [[3rd Party World Generators|3rd Party World Generators]]
