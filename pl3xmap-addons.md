@@ -1,5 +1,3 @@
-# Pl3xMap Addons
-
 ## [Pl3xMap-Claims](https://github.com/BillyGalbreath/Pl3xMap-Claims)
 "Pl3xMap addon for various claim plugins"  
 
