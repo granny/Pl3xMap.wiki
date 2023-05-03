@@ -7,6 +7,8 @@
     * [[advanced.yml|advanced.yml]]
   * [[Language|Language]]
   * [[Pl3xMap Integrations|pl3xmap-integrations]]
+    * [[Plugins/mods with native support for Pl3xMap|https://github.com/BillyGalbreath/Pl3xMap/wiki/pl3xmap-integrations/#pluginsmods-with-native-support-for-pl3xmap]]
+    * [[Addons that add Pl3xmap support into other plugins/mods|https://github.com/BillyGalbreath/Pl3xMap/wiki/pl3xmap-integrations/#addons-that-add-pl3xmap-support-into-other-pluginsmods]]
   * [[Internal, External and Reverse Proxy Web Servers|Internal,-External-and-Reverse-Proxy-Web-Servers]]
   * [[3rd Party World Generators|3rd Party World Generators]]
   * [[Generate Color Lists|Generate-Color-Lists]]
