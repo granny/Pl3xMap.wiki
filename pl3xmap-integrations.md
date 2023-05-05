@@ -14,8 +14,6 @@ Pending https://github.com/mbax/VanishNoPacket/pull/727
 
 Adds the ability to show worldborders created by ChunkyBorder on Pl3xMap.
 
-Pending https://github.com/pop4959/ChunkyBorder/pull/56
-
 ***
 
 ## [HuskHomes](https://github.com/WiIIiam278/HuskHomes2)
