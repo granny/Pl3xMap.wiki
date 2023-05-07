@@ -10,7 +10,7 @@
     * [[markers/|https://github.com/BillyGalbreath/Pl3xMap/wiki/Configuration#markers]]
   * [[Language|Language]]
   * [[Addons and Integrations|pl3xmap-integrations]]
-    * [[Pl3xMap Integrations|https://github.com/BillyGalbreath/Pl3xMap/wiki/Ppl3xMap-Addons-&-Integrations#pl3xmap-integrations]]
+    * [[Pl3xMap Integrations|hhttps://github.com/BillyGalbreath/Pl3xMap/wiki/Pl3xMap-Addons-&-Integrations]]
     * [[Pl3xMap Addons|https://github.com/BillyGalbreath/Pl3xMap/wiki/Ppl3xMap-Addons-&-Integrations#pl3xmap-addons]]
   * [[Internal, External and Reverse Proxy Web Servers|Internal,-External-and-Reverse-Proxy-Web-Servers]]
   * [[3rd Party World Generators|3rd Party World Generators]]
