@@ -30,4 +30,11 @@ Adds the ability to [display public homes & warp markers](https://william278.net
 Gives you the ability to display claim areas on Pl3xMap for the plugins that it supports.  
 Currently works with GriefPrevention, WorldGuard & ClaimChunk.
 
+## [Pl3xMap-Signs](https://github.com/BillyGalbreath/Pl3xMap-Signs)
+"Pl3xMap addon to show signs on the map"  
 
+## [Pl3xMap-Mobs](https://github.com/BillyGalbreath/Pl3xMap-Mobs)
+"Pl3xMap addon to show loaded mobs on the map"  
+
+## [DeathSpots](https://github.com/BillyGalbreath/DeathSpots)
+"Pl3xMap addon to shows player death spots on the map"  
