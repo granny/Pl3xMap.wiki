@@ -23,7 +23,7 @@ Adds the ability to show worldborders created by ChunkyBorder on Pl3xMap.
 Adds the ability to [display public homes & warp markers](https://william278.net/docs/huskhomes/map-hooks) on Pl3xMap.
 
 
-# Pl3xmap Addons
+# Pl3xMap Addons
 Add extra capabilities to Pl3xMap or add Pl3xMap support into other plugins/mods!
 
 ## [Pl3xMap-Claims](https://github.com/BillyGalbreath/Pl3xMap-Claims)
