@@ -9,7 +9,7 @@
     * [[player-tracker.yml|https://github.com/BillyGalbreath/Pl3xMap/wiki/Configuration#player-trackeryml]]
     * [[markers/|https://github.com/BillyGalbreath/Pl3xMap/wiki/Configuration#markers]]
   * [[Language|Language]]
-  * [[Addons and Integrations|Pl3xMap-Addons-&-Integrations]]
+  * [[Addons and Integrations|pl3xmap-integrations]]
     * [[Pl3xMap Integrations|https://github.com/BillyGalbreath/Pl3xMap/wiki/Ppl3xMap-Addons-&-Integrations#pl3xmap-integrations]]
     * [[Pl3xMap Addons|https://github.com/BillyGalbreath/Pl3xMap/wiki/Ppl3xMap-Addons-&-Integrations#pl3xmap-addons]]
   * [[Internal, External and Reverse Proxy Web Servers|Internal,-External-and-Reverse-Proxy-Web-Servers]]
