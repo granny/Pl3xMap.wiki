@@ -2,9 +2,12 @@
 * **Server Admins**:
   * [[Installation|Installation]]
   * [[Commands and Permissions|Commands-and-Permissions]]
-  * **Configuration**
-    * [[config.yml|config.yml]]
-    * [[advanced.yml|advanced.yml]]
+  * [[Configuration|configuration]]
+    * [[config.yml|https://github.com/BillyGalbreath/Pl3xMap/wiki/Configuration#configyml]]
+    * [[locale/|https://github.com/BillyGalbreath/Pl3xMap/wiki/Configuration#local]]
+    * [[colors.yml|https://github.com/BillyGalbreath/Pl3xMap/wiki/Configuration#colorsyml]]
+    * [[player-tracker.yml|https://github.com/BillyGalbreath/Pl3xMap/wiki/Configuration#player-trackeryml]]
+    * [[markers/|https://github.com/BillyGalbreath/Pl3xMap/wiki/Configuration#markers]]
   * [[Language|Language]]
   * [[Addons and Integrations|pl3xmap-integrations]]
     * [[Plugins/mods with native support for Pl3xMap|https://github.com/BillyGalbreath/Pl3xMap/wiki/pl3xmap-integrations/#pluginsmods-with-native-support-for-pl3xmap]]
