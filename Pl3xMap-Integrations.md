@@ -32,6 +32,9 @@ Add extra capabilities to Pl3xMap or add Pl3xMap support into other plugins/mods
 Gives you the ability to display claim areas on Pl3xMap for the plugins that it supports.  
 Currently works with ClaimChunk, GriefDefender, GriefPrevention, & WorldGuard.
 
+## [Pl3xMap-Banners](https://github.com/BillyGalbreath/Pl3xMap-Banners)
+"Pl3xMap addon to show banners on the map"  
+
 ## [Pl3xMap-Signs](https://github.com/BillyGalbreath/Pl3xMap-Signs)
 "Pl3xMap addon to show signs on the map"  
 
