@@ -33,7 +33,7 @@ There are specific sections for a variety of web servers.
 
 ### Apache2
 
-```xml
+```ApacheConf
 <VirtualHost *:80>
     ServerName example.com
     ServerAdmin admin@example.com
