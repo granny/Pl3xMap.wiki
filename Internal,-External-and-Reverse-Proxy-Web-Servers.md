@@ -27,9 +27,28 @@ Before you begin, ensure you have:
 
 There are specific sections for a variety of web servers.
 
-<!-- - [Apache2](#apache2) --->
+- [Apache2](#apache2)
 - [NGINX](#nginx)
 - [Caddy](#caddy)
+
+### Apache2
+
+```xml
+<VirtualHost *:80>
+    ServerName example.com
+    ServerAdmin admin@example.com
+    DocumentRoot "/var/www/"
+    <Directory "/var/www/">
+        Options -Indexes +FollowSymLinks -MultiViews
+        AllowOverride All
+        Require all granted
+    </Directory>
+    <FilesMatch "(\.gz)$">
+        Header set Content-Encoding gzip
+        Header append Vary Accept-Encoding
+    </FilesMatch>
+</VirtualHost>
+```
 
 ### NGINX
 
