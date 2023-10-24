@@ -1,1 +1,1 @@
-moved to [here](Configuration.md)
+moved to [here](Configuration)
