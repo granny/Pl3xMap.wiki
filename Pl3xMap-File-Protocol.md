@@ -88,8 +88,8 @@ int packed = ((block & 1023) << 22) | ((biome & 1023) << 12) | (yPos & 4095)
 To unpack
 ```java
 int block = packed >> 22;
-int biome = (packed << 10) >> 22;
-int yPos = (packed << 20) >> 20;
+int biome = (packed & 0b0000000000_1111111111_000000000000) >>> 12;
+int yPos = packed & 0b0000000000_0000000000_111111111111;
 ```
 
 ### Palette Indexes

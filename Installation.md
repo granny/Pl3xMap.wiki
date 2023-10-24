@@ -16,6 +16,6 @@ Once you've followed the steps above, you can access your newly set-up map by op
 
 </div>
 
-You are now running the map using the built in internal web server. If you already have an external web server (or want to add one) follow the [[external server instructions|Internal-vs-External-Web-Server]].
+You are now running the map using the built in internal web server. If you already have an external web server (or want to add one) follow the [[external server instructions|Internal,-External-and-Reverse-Proxy-Web-Servers]].
 
 Your map <u>**will be empty**</u> at this point, and this is normal. You will need to a few seconds to minutes for the initial renders to finish.

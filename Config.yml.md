@@ -1,1 +1,1 @@
-lol
+moved to [here](Configuration.md)

@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://raw.githubusercontent.com/pl3xgaming/Pl3xMap/master/plugin/src/main/resources/web/images/og.png" width="600" alt="Pl3xMap" />
+<img src="https://raw.githubusercontent.com/granny/Pl3xMap/v3/webmap/public/images/og.png" width="600" alt="Pl3xMap" />
 </p>
 
 
