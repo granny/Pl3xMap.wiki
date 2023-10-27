@@ -6,7 +6,7 @@ A vanish plugin.
 
 Adds the ability to hide vanished players on Pl3xMap.
 
-Pending https://github.com/mbax/VanishNoPacket/pull/727
+Pending https://github.com/mbax/VanishNoPacket/pull/731
 
 ***
 
