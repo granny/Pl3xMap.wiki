@@ -56,4 +56,4 @@ In order to use the Pl3xMap API in your plugin or addon you must first import it
 
 ### Javadocs
 
-https://billygalbreath.github.io/Pl3xMap/
+https://granny.github.io/Pl3xMap/
