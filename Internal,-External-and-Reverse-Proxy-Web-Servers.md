@@ -91,14 +91,13 @@ First install Caddy and go through the initial setup: https://caddyserver.com/do
 
 Add this snippet to your caddyfile:
 ```caddyfile
-<YOUR_DOMAIN>
-root * </path/to/plugins/Pl3xMap/web>
-file_server
-@gz {
-	path *.gz
-}
-handle @gz {
-	header Content-Encoding gzip
+<YOUR_DOMAIN> {
+	root * </path/to/plugins/Pl3xMap/web>
+
+	@gz path *.gz
+	header @gz Content-Encoding gzip
+
+	file_server
 }
 ```
 This will create a new site config for Pl3xMap. As usual, replace `<YOUR_DOMAIN>` with your domain.  
