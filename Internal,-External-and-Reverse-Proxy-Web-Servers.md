@@ -70,7 +70,7 @@ server {
   index index.html; # the index file name
 
   # Pl3xMap uses statically compressed files for extensive data
-  location ^~ \.gz$ {
+  location ~ \.gz$ {
     gzip off; # Ensure nginx doesn't double-compress
     add_header Content-Encoding gzip;
   }
