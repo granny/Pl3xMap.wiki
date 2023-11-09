@@ -4,7 +4,7 @@ Pl3xMap ships with an internal web server that comes all the bells and whistles 
 
 The default address to bind to is `0.0.0.0` which binds to all interfaces the machine is assigned to. **Do not set this to your server's public IP or domain!** This should not be changed if you don't know what it does.
 
-The default port is 8080. Ensure the port you use is open to outside internet connections so others can access the map. You can set it to port `80` if no other services are using it, which will allow users to use the map without specifying a port in the address bar.
+The default port is 8080. Ensure the port you use is open to outside internet connections so others can access the map. Once that's done you can forward it's traffic to port `80` (if no other services are using it) which will allow users to use the map without specifying a port in the address bar.
 
 By default, the internal web server is enabled for your convenience.  
 If you need more advanced features, such as SSL, you'll need to use an [external web server](#external-server) or a [reverse proxy](#reverse-proxy).  
