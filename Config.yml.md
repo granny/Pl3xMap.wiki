@@ -132,13 +132,6 @@ world-settings:
       # vintage_story, basic, biomes, flowermap, inhabited, night, and vanilla
       renderers:
         vintage_story: overworld_basic
-        biomes: overworld_biomes
-        night: overworld_night
-      # Renderers to use. Each renderer will render a different
-      # type of map. The built-in renderers include:
-      # vintage_story, basic, biomes, flowermap, inhabited, night, and vanilla
-#      renderers:
-#        vintage_story: overworld_basic
     ui:
       # The display name of the world in the world list.
       # Use <world> to use the official world name.
