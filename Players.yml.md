@@ -12,7 +12,7 @@
 │    └── <a href="lang-en.yml">lang-en.yml</a>
 ├─ 📁markers
 │    └── 📁 &lt;world directories&gt;
-│           └── <a href="Custom-Markers.md">&lt;custom marker&gt;</a>
+│           └── <a href="Custom-Markers">&lt;custom marker&gt;</a>
 └─ 📁web
      └── &lt;webmap files&gt;
 </pre>
