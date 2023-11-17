@@ -19,11 +19,16 @@
 
 ## How to create your own custom markers
 
-Each JSON file is treated as it's own layer for whichever world directory you place the file in `markers/`. You can add multiple markers in one layer under the `markers` option shown below.
+All your custom markers live in the `markers/` directory.
+It automatically gets populated with folders that correspond to the "worlds" or "dimensions" that are available in your server.
+Each JSON file is treated as it's own "layer" that can hold multiple markers.
+Below is what it would look like if you created a `custom_square.json` "layer" that appears in the `world` world.
 
-TODO: Make this page better
+You can run `/map reload` to update the map with your new markers anytime you make any changes.
 
-### Example:
+### Example
+
+#### JSON File
 ```json
 # Pl3xMap/markers/world/custom_square.json
 {
@@ -77,3 +82,6 @@ TODO: Make this page better
     ]
 }
 ```
+
+### Marker 
+![Shows an image of a custom square marker that appears on the webmap](images/custom_square.png)
