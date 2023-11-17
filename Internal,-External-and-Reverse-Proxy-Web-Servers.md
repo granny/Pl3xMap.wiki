@@ -1,6 +1,6 @@
 ## Internal Server
 
-Pl3xMap ships with an internal web server that comes all the bells and whistles you'll need to get your map online and sharable. See the config for it [here](https://github.com/BillyGalbreath/Pl3xMap/wiki/Config.yml#settingsinternal-webserver).
+Pl3xMap ships with an internal web server that comes all the bells and whistles you'll need to get your map online and sharable. See the config for it [here](config.yml).
 
 The default address to bind to is `0.0.0.0` which binds to all interfaces the machine is assigned to. **Do not set this to your server's public IP or domain!** This should not be changed if you don't know what it does.
 
@@ -181,7 +181,7 @@ This section assumes that you have:
 - Successfully set up an [external web server](#external-server) or [reverse proxy](#reverse-proxy).
 
 SSL is important to keep the users accessing your site secure.  
-You can get a free SSL certificate by running the commands below:
+Assuming you're running on a Ubuntu distro, you can get a free SSL certificate by running the commands below:
 
 ```sh
 $ sudo apt update
