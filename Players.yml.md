@@ -39,6 +39,9 @@ settings:
     # Z-Index order players layer shows up in the map.
     # (higher values are drawn on top of lower values)
     z-index: 999
+    # How often (in seconds) to update the marker.
+    # Setting to 0 is the same as setting it to 1.
+    update-interval: 0
   # The player icon.
   # Icon must be in the web/images/icon/ directory.
   icon: players
