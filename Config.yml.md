@@ -146,6 +146,13 @@ world-settings:
       coords: bottomcenter
       # The display position for the link box
       link: bottomright
+    center:
+      # The x coordinate for the map to load at.
+      # A value of -1 will default to world spawn.
+      x: -1
+      # The z coordinate for the map to load at.
+      # A value of -1 will default to world spawn.
+      z: -1
     zoom:
       # The default zoom when loading the map in browser.
       # Normal sized tiles (1 pixel = 1 block) are
@@ -163,9 +170,7 @@ world-settings:
     enabled: true
     render:
       renderers:
-        basic: overworld_basic
-        biomes: overworld_biomes
-        night: overworld_night
+        vintage_story: overworld_basic
     ui:
       display-name: Overworld
       order: 0
