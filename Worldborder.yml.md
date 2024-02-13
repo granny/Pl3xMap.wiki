@@ -34,6 +34,9 @@ settings:
     # Z-Index order vanilla world border layer shows up in the map.
     # (higher values are drawn on top of lower values)
     z-index: 500
+    # How often (in seconds) to update the marker.
+    # Setting to 0 is the same as setting it to 1.
+    update-interval: 30
   style:
     stroke:
       # Stroke color (#AARRGGBB)
