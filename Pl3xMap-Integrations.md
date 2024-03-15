@@ -42,5 +42,5 @@ Currently works with ClaimChunk, GriefDefender, GriefPrevention, & WorldGuard.
 ## [Pl3xMap-Mobs](https://github.com/ryderbelserion/Pl3xMap-Mobs)
 "Pl3xMap addon to show loaded mobs on the map"
 
-## [DeathSpots](https://github.com/ryderbelserion/DeathSpots)
+## [DeathSpots](https://github.com/Johnibur/DeathSpots)
 "Pl3xMap addon to shows player death spots on the map"
