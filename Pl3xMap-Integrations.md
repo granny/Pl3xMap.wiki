@@ -25,24 +25,22 @@ Adds the ability to [display public homes & warp markers](https://william278.net
 
 # Pl3xMap Addons
 ~~Add extra capabilities to Pl3xMap or add Pl3xMap support into other plugins/mods!~~  
-All the projects listed below have been privated after Billy announced his retirement from Minecraft.
+The projects listed below are forks of the original addons. There's no guarantee you will get support for any that are listed below.
 
-```
-## [Pl3xMap-Claims](https://github.com/BillyGalbreath/Pl3xMap-Claims)
+## [Pl3xMap-Claims](https://github.com/ryderbelserion/Pl3xMap-Claims)
 "Pl3xMap addon for various claim plugins"
 
 Gives you the ability to display claim areas on Pl3xMap for the plugins that it supports.  
 Currently works with ClaimChunk, GriefDefender, GriefPrevention, & WorldGuard.
 
-## [Pl3xMap-Banners](https://github.com/BillyGalbreath/Pl3xMap-Banners)
+## [Pl3xMap-Banners](https://github.com/ryderbelserion/Pl3xMap-Banners)
 "Pl3xMap addon to show banners on the map"
 
-## [Pl3xMap-Signs](https://github.com/BillyGalbreath/Pl3xMap-Signs)
+## [Pl3xMap-Signs](https://github.com/ryderbelserion/Pl3xMap-Signs)
 "Pl3xMap addon to show signs on the map"
 
-## [Pl3xMap-Mobs](https://github.com/BillyGalbreath/Pl3xMap-Mobs)
+## [Pl3xMap-Mobs](https://github.com/ryderbelserion/Pl3xMap-Mobs)
 "Pl3xMap addon to show loaded mobs on the map"
 
-## [DeathSpots](https://github.com/BillyGalbreath/DeathSpots)
+## [DeathSpots](https://github.com/ryderbelserion/DeathSpots)
 "Pl3xMap addon to shows player death spots on the map"
-```
