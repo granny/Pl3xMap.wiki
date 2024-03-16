@@ -44,3 +44,6 @@ Currently works with ClaimChunk, GriefDefender, GriefPrevention, & WorldGuard.
 
 ## [DeathSpots](https://github.com/Johnibur/DeathSpots)
 "Pl3xMap addon to shows player death spots on the map"
+
+## [Pl3xMap-SuperVanish](https://github.com/srnyx/Pl3xMap-SuperVanish)
+"Pl3xMap addon that adds the ability to hide vanished players from SuperVanish on Pl3xMap.
