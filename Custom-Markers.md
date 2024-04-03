@@ -28,6 +28,9 @@ Each JSON file is treated as it's own "layer" that can hold multiple markers.
 
 You can run `/map reload` to update the map with your new markers anytime you make any changes.
 
+> [!NOTE]
+> Keys that end with a question mark indicate an optional key/object. Types that end with a question mark indicate that they can be set as null.
+
 ## Layer JSON file
 
 ### Layer object
