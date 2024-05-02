@@ -74,6 +74,14 @@ server {
     gzip off; # Ensure nginx doesn't double-compress
     add_header Content-Encoding gzip;
   }
+
+  # Pl3xMap uses Server Sent Events through the /sse route for realtime marker updatess
+  location /sse {
+    chunked_transfer_encoding off;
+    proxy_buffering off;
+    proxy_cache off;
+    proxy_pass http://<SERVER IP>:<Pl3xMap Internal Web Server Port>;
+  }
 }
 ```
 
@@ -94,8 +102,14 @@ Add this snippet to your caddyfile:
 <YOUR_DOMAIN> {
 	root * </path/to/plugins/Pl3xMap/web>
 
+	# Pl3xMap uses statically compressed files for extensive data
 	@gz path *.gz
 	header @gz Content-Encoding gzip
+
+	# Pl3xMap uses Server Sent Events through the /sse route for realtime marker updatess
+	reverse_proxy /sse* localhost:8084 {
+		flush_interval -1
+	}
 
 	file_server
 }
