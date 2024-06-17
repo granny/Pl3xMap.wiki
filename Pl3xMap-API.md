@@ -10,7 +10,7 @@ In order to use the Pl3xMap API in your plugin or addon you must first import it
       }
   }
   dependencies {
-      compileOnly "maven.modrinth:pl3xmap:1.20.4-476"
+      compileOnly "maven.modrinth:pl3xmap:1.21-500"
   }
   ```
 
@@ -26,7 +26,7 @@ In order to use the Pl3xMap API in your plugin or addon you must first import it
       }
   }
   dependencies {
-      compileOnly("maven.modrinth:pl3xmap:1.20.4-476")
+      compileOnly("maven.modrinth:pl3xmap:1.21-500")
   }
   ```
 
@@ -46,7 +46,7 @@ In order to use the Pl3xMap API in your plugin or addon you must first import it
       <dependency>
           <groupId>maven.modrinth</groupId>
           <artifactId>pl3xmap</artifactId>
-          <version>1.20.4-476</version>
+          <version>1.21-500</version>
           <scope>provided</scope>
       </dependency>
   </dependencies>
