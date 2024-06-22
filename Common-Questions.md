@@ -99,3 +99,44 @@
 1. Put the name of the image you want to use (if your image is named `cool_world.png` - put `cool_world`)
 1. Go to the `web/images/icon` directory and place the images you set in the config, in that folder.
 1. Reload the plugin
+
+## How do I stop a specific world from showing up?
+
+First, you need to understand how the config works. When you open your `config.yml` file you should see a `world-settings` section with a `default` key. All the options under this section are what apply the "defaults" to all the worlds in your server.
+
+Below is a very stripped down version of the config (The three dots symbolize other options that may exist in your config, but were excluded for educational purposes):
+
+```yaml
+settings:
+  ...
+world-settings:
+  default:
+    enabled: true
+    ...
+  world:
+    ...
+  world_nether:
+    ...
+  world_the_end:
+    enabled: false
+```
+
+In this example, all the worlds (in this case, `world` and `world_nether`) will be visible except for `world_the_end`.
+
+You could also do it the opposite way to *hide* all your world except for one or two that you want visible. This would look something like this:
+```yaml
+settings:
+  ...
+world-settings:
+  default:
+    enabled: false
+    ...
+  world:
+    enabled: true
+  world_nether:
+    ...
+  world_the_end:
+    enabled: true
+```
+
+In this example, all the worlds will not be visible except for `world` and `world_the_end`. Any future worlds that get added will not be visible until I come back to the config to override the default for those specific worlds.
