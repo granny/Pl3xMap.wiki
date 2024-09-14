@@ -42,6 +42,8 @@ settings:
     # How often (in seconds) to update the marker.
     # Setting to 0 is the same as setting it to 1.
     update-interval: 0
+    # Whether to push this layer through SSE or not.
+    live-update: true
   # The player icon.
   # Icon must be in the web/images/icon/ directory.
   icon: players
