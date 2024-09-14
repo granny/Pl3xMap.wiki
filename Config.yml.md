@@ -80,6 +80,12 @@ settings:
     # for security reasons. But you do you, boo boo.
     follow-symlinks: false
   performance:
+    live-update:
+      # Whether or not the real-time marker system should run.
+      enabled: true
+      # The number of process-threads to use for real-time marker updates on the map.
+      # Value of -1 will use 50% of the available cpu-threads. (recommended)
+      threads: -1
     # The number of process-threads to use for loading and scanning chunks.
     # Value of -1 will use 50% of the available cpu-threads. (recommended)
     render-threads: -1
@@ -129,7 +135,7 @@ world-settings:
         - type: world-border
       # Renderers to use. Each renderer will render a different
       # type of map. The built-in renderers include:
-      # vintage_story, basic, biomes, flowermap, inhabited, night, and vanilla
+      # vintage_story, basic, biomes, flowermap, inhabited, night, nether_roof, and vanilla
       renderers:
         vintage_story: overworld_basic
     ui:
