@@ -1023,6 +1023,7 @@ blocks:
   grass:
     - minecraft:fern
     - minecraft:grass
+    - minecraft:short_grass
     - minecraft:grass_block
     - minecraft:large_fern
     - minecraft:potted_fern
