@@ -40,8 +40,8 @@ command:
     success: <red>You don't have any pending confirmations
   fullrender:
     description: Fully render a world
-    starting: <green>Full render starting. Check <grey>/map status</grey> for more
-      info
+    starting: <green>Full render starting. Check <grey>/map status</grey> for info
+    no-region-files-found: <red>No region files found for <world>. Please either pregenerate your world using <u><click:open_url:'https://modrinth.com/plugin/chunky'>Chunky</click></u> or wait for the loaded chunks to save.
   help:
     description: Get help for Pl3xmap commands
     argument:
@@ -51,9 +51,13 @@ command:
     already-hidden: <grey><player> <red>is already hidden from the map
     success: <grey><player> <green>is now hidden from the map
   pause:
-    description: Toggle the pause state of renderers
+    description: Pause renderers
     paused: <green>Renderers are now paused
-    unpaused: <green>Renderers are now unpaused
+    already-paused: <grey>Renderers are already paused
+  resume:
+    description: Resume renderers
+    paused: <green>Renderers are now resumed
+    already-paused: <grey>Renderers have already resumed
   radiusrender:
     description: Render a section of a world
     starting: <green>Radius render starting. Check <grey>/map status</grey> for more
@@ -131,6 +135,9 @@ ui:
   blockinfo:
     label: BlockInfo
     value: <block><br /><biome>
+    unknown:
+      block: Unknown block
+      biome: Unknown biome
   coords:
     label: Coordinates
     value: <x>, <y>, <z>
