@@ -69,27 +69,27 @@ System.out.println(packed);                // outputs the packed integer
 
 The packed integer contains the block, biome, and y coordinate. These are all integers after being unpacked.
 
-The first 10 bits are the block.  
-The next 10 bits are the biome.  
+The first 11 bits are the block.  
+The next 9 bits are the biome.  
 The remaining 12 bits are the y coordinate.
 
 ```
 11111111111111111111111111111111 - 32 bits
-1111111111                       - 10 bits (block)
-          1111111111             - 10 bits (biome)
+11111111111                      - 11 bits (block)
+           111111111             -  9 bits (biome)
                     111111111111 - 12 bits (yPos)
 ```
 
 To pack
 ```java
-int packed = ((block & 1023) << 22) | ((biome & 1023) << 12) | (yPos & 4095)
+int packed = ((block & 2047) << 21) | ((biome & 511) << 12) | (yPos & 4095)
 ```
 
 To unpack
 ```java
-int block = packed >> 22;
-int biome = (packed & 0b0000000000_1111111111_000000000000) >>> 12;
-int yPos = packed & 0b0000000000_0000000000_111111111111;
+int block = packed >> 21;
+int biome = (packed & 0b00000000000_111111111_000000000000) >>> 12;
+int yPos = packed & 0b00000000000_000000000_111111111111;
 ```
 
 ### Palette Indexes
