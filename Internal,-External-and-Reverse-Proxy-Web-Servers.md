@@ -7,11 +7,14 @@ The default address to bind to is `0.0.0.0` which binds to all interfaces the ma
 The default port is 8080. Ensure the port you use is open to outside internet connections so others can access the map. Once that's done you can forward it's traffic to port `80` (if no other services are using it) which will allow users to use the map without specifying a port in the address bar.
 
 By default, the internal web server is enabled for your convenience.  
-If you need more advanced features, such as SSL, you'll need to use an [external web server](#external-server) or a [reverse proxy](#reverse-proxy).  
-
-:warning: Setting up an external web server or a reverse proxy is for advanced users only! :warning:
+If you need more advanced features, such as SSL, you'll need to use an [external web server](#external-server) or a [reverse proxy](#reverse-proxy).
 
 ## External Server
+
+> [!IMPORTANT]  
+> Setting up an external web server is for **Advanced Users** only!
+> 
+> You must have prior experience setting up and configuring Apache2, NGINX, or Caddy.
 
 Some users may want to disable the internal web server to use their own external web server.  
 If your external web server can't access Pl3xMap's tiles, you can set up a [reverse proxy](#reverse-proxy). Otherwise, follow this section to route all traffic through an external web server.
@@ -125,6 +128,11 @@ Reload your caddyfile, navigating to `https://<YOUR_DOMAIN>/` should now show yo
 Caddy will automatically handle the HTTPS authentication for your webpage, no need to setup SSL yourself!  
 
 ## Reverse Proxy
+
+> [!IMPORTANT]  
+> Setting up a reverse proxy is for **Advanced Users** only!
+> 
+> You must have prior experience setting up and configuring NGINX, or Caddy.
 
 "A reverse proxy is a server that sits in front of one or more web servers, intercepting requests from clients."  
 \- [Cloudflare](https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/)
