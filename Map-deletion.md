@@ -1,0 +1,1 @@
+How can i delete a map? I've tried deleting the tiles map and region inside the world folder but nothing seems to help.
