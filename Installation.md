@@ -8,13 +8,9 @@ Installing Pl3xMap is quite easy.
 
 Once you've followed the steps above, you can access your newly set-up map by opening `http://your-ip:port` in your browser. Your ip being the ip/domain you use to connect to your server, and the port being the one set in `config.yml`.
 
-<div align="center">
-
-| ⚠️ Note ⚠️ |
-| :---: |
-| _Pl3xMap uses port 8080 by default, this can be changed in the `config.yml` file.<br>Some server hosts may have port restrictions. It is up to _you_ to<br>contact your host to find out what ports you have available to you._ |
-
-</div>
+> [!IMPORTANT]
+> Pl3xMap uses port 8080 by default, this can be changed in the `config.yml` file. Some server hosts may have port restrictions.
+> It is up to _you_ to contact your host to find out what ports you have available to you.
 
 You are now running the map using the built in internal web server. If you already have an external web server (or want to add one) follow the [[external server instructions|Internal,-External-and-Reverse-Proxy-Web-Servers]].
 
