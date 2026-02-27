@@ -28,6 +28,8 @@ settings:
     invisible: true
     # Should spectators be hidden from the map.
     spectators: true
+    # Should hidden players be shown in the sidebar.
+    show-hidden-players-in-sidebar: false
   layer:
     # Whether the players layer control shows up in the layers list or not.
     show-controls: true
